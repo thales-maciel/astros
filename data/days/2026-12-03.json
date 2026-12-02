@@ -1,0 +1,4875 @@
+{
+  "date": "2026-12-03",
+  "timezone": "UTC",
+  "generated_at": "2026-12-02T02:40:06Z",
+  "daily": {
+    "headline": "Waning Crescent with the Moon in Libra",
+    "summary": "The Moon spends 24 hours in Libra, setting the day's dominant emotional tone. The tightest major aspect is Moon opposition Saturn near 11:00 UTC with a 0.07 degree orb.",
+    "highlights": [
+      "The Moon spends 24 hours in Libra, setting the day's dominant emotional tone.",
+      "The tightest major aspect is Moon opposition Saturn near 11:00 UTC with a 0.07 degree orb."
+    ]
+  },
+  "hours": [
+    {
+      "hour": 0,
+      "datetime": "2026-12-03T00:00:00Z",
+      "headline": "Uranus trines Pluto",
+      "summary": "The Last Quarter Moon favors release, course correction, and practical closure. The Moon in Libra highlights balance, diplomacy, aesthetics, and relationship awareness. Saturn is retrograde, emphasizing review around responsibility, limits, discipline, and commitments. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Neptune is retrograde, clarifying dreams, ideals, illusions, and spiritual sensitivity. Uranus trines Pluto, creating ease, flow, and natural support between their themes. Moon opposes Neptune, highlighting polarity, projection, and the need for balance.",
+      "moon_phase": "Last Quarter",
+      "moon_sign": "Libra",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": false,
+        "saturn_retrograde": true,
+        "uranus_retrograde": true,
+        "neptune_retrograde": true,
+        "pluto_retrograde": false,
+        "full_moon": false,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 250.8191,
+          "sign": "Sagittarius",
+          "degree": 10.8191,
+          "retrograde": false,
+          "speed": 1.01406
+        },
+        "moon": {
+          "longitude": 182.1313,
+          "sign": "Libra",
+          "degree": 2.1313,
+          "retrograde": false,
+          "speed": 12.97674
+        },
+        "mercury": {
+          "longitude": 234.9764,
+          "sign": "Scorpio",
+          "degree": 24.9764,
+          "retrograde": false,
+          "speed": 1.47954
+        },
+        "venus": {
+          "longitude": 209.1657,
+          "sign": "Libra",
+          "degree": 29.1657,
+          "retrograde": false,
+          "speed": 0.60661
+        },
+        "mars": {
+          "longitude": 152.6646,
+          "sign": "Virgo",
+          "degree": 2.6646,
+          "retrograde": false,
+          "speed": 0.35923
+        },
+        "jupiter": {
+          "longitude": 146.8603,
+          "sign": "Leo",
+          "degree": 26.8603,
+          "retrograde": false,
+          "speed": 0.03253
+        },
+        "saturn": {
+          "longitude": 7.9893,
+          "sign": "Aries",
+          "degree": 7.9893,
+          "retrograde": true,
+          "speed": -0.01455
+        },
+        "uranus": {
+          "longitude": 63.3801,
+          "sign": "Gemini",
+          "degree": 3.3801,
+          "retrograde": true,
+          "speed": -0.04161
+        },
+        "neptune": {
+          "longitude": 1.6412,
+          "sign": "Aries",
+          "degree": 1.6412,
+          "retrograde": true,
+          "speed": -0.00572
+        },
+        "pluto": {
+          "longitude": 303.6002,
+          "sign": "Aquarius",
+          "degree": 3.6002,
+          "retrograde": false,
+          "speed": 0.02133
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.22
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "neptune",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 0.49
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.72
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "uranus",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.25
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.47
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.74
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 1.88
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.96
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "jupiter",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.31
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 2.83
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.5
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.39
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "pluto",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 4.43
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.61
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "jupiter",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 5.8
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 5.86
+        }
+      ]
+    },
+    {
+      "hour": 1,
+      "datetime": "2026-12-03T01:00:00Z",
+      "headline": "Uranus trines Pluto",
+      "summary": "The Last Quarter Moon favors release, course correction, and practical closure. The Moon in Libra highlights balance, diplomacy, aesthetics, and relationship awareness. Saturn is retrograde, emphasizing review around responsibility, limits, discipline, and commitments. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Neptune is retrograde, clarifying dreams, ideals, illusions, and spiritual sensitivity. Uranus trines Pluto, creating ease, flow, and natural support between their themes. Mars squares Uranus, adding friction that asks for action, adjustment, or honesty.",
+      "moon_phase": "Last Quarter",
+      "moon_sign": "Libra",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": false,
+        "saturn_retrograde": true,
+        "uranus_retrograde": true,
+        "neptune_retrograde": true,
+        "pluto_retrograde": false,
+        "full_moon": false,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 250.8613,
+          "sign": "Sagittarius",
+          "degree": 10.8613,
+          "retrograde": false,
+          "speed": 1.01407
+        },
+        "moon": {
+          "longitude": 182.6718,
+          "sign": "Libra",
+          "degree": 2.6718,
+          "retrograde": false,
+          "speed": 12.96564
+        },
+        "mercury": {
+          "longitude": 235.038,
+          "sign": "Scorpio",
+          "degree": 25.038,
+          "retrograde": false,
+          "speed": 1.48005
+        },
+        "venus": {
+          "longitude": 209.191,
+          "sign": "Libra",
+          "degree": 29.191,
+          "retrograde": false,
+          "speed": 0.60756
+        },
+        "mars": {
+          "longitude": 152.6795,
+          "sign": "Virgo",
+          "degree": 2.6795,
+          "retrograde": false,
+          "speed": 0.35897
+        },
+        "jupiter": {
+          "longitude": 146.8617,
+          "sign": "Leo",
+          "degree": 26.8617,
+          "retrograde": false,
+          "speed": 0.0324
+        },
+        "saturn": {
+          "longitude": 7.9887,
+          "sign": "Aries",
+          "degree": 7.9887,
+          "retrograde": true,
+          "speed": -0.01447
+        },
+        "uranus": {
+          "longitude": 63.3784,
+          "sign": "Gemini",
+          "degree": 3.3784,
+          "retrograde": true,
+          "speed": -0.04161
+        },
+        "neptune": {
+          "longitude": 1.641,
+          "sign": "Aries",
+          "degree": 1.641,
+          "retrograde": true,
+          "speed": -0.0057
+        },
+        "pluto": {
+          "longitude": 303.6011,
+          "sign": "Aquarius",
+          "degree": 3.6011,
+          "retrograde": false,
+          "speed": 0.02135
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.22
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.7
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "uranus",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.71
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.93
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "neptune",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 1.03
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.74
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 1.82
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.96
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "jupiter",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.33
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 2.87
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.49
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.39
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "pluto",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 4.41
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.61
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 5.32
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "jupiter",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 5.82
+        }
+      ]
+    },
+    {
+      "hour": 2,
+      "datetime": "2026-12-03T02:00:00Z",
+      "headline": "Moon trines Uranus",
+      "summary": "The Last Quarter Moon favors release, course correction, and practical closure. The Moon in Libra highlights balance, diplomacy, aesthetics, and relationship awareness. Saturn is retrograde, emphasizing review around responsibility, limits, discipline, and commitments. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Neptune is retrograde, clarifying dreams, ideals, illusions, and spiritual sensitivity. Moon trines Uranus, creating ease, flow, and natural support between their themes. Uranus trines Pluto, creating ease, flow, and natural support between their themes.",
+      "moon_phase": "Last Quarter",
+      "moon_sign": "Libra",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": false,
+        "saturn_retrograde": true,
+        "uranus_retrograde": true,
+        "neptune_retrograde": true,
+        "pluto_retrograde": false,
+        "full_moon": false,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 250.9036,
+          "sign": "Sagittarius",
+          "degree": 10.9036,
+          "retrograde": false,
+          "speed": 1.01409
+        },
+        "moon": {
+          "longitude": 183.2118,
+          "sign": "Libra",
+          "degree": 3.2118,
+          "retrograde": false,
+          "speed": 12.95462
+        },
+        "mercury": {
+          "longitude": 235.0997,
+          "sign": "Scorpio",
+          "degree": 25.0997,
+          "retrograde": false,
+          "speed": 1.48056
+        },
+        "venus": {
+          "longitude": 209.2163,
+          "sign": "Libra",
+          "degree": 29.2163,
+          "retrograde": false,
+          "speed": 0.6085
+        },
+        "mars": {
+          "longitude": 152.6945,
+          "sign": "Virgo",
+          "degree": 2.6945,
+          "retrograde": false,
+          "speed": 0.35871
+        },
+        "jupiter": {
+          "longitude": 146.863,
+          "sign": "Leo",
+          "degree": 26.863,
+          "retrograde": false,
+          "speed": 0.03227
+        },
+        "saturn": {
+          "longitude": 7.9881,
+          "sign": "Aries",
+          "degree": 7.9881,
+          "retrograde": true,
+          "speed": -0.0144
+        },
+        "uranus": {
+          "longitude": 63.3766,
+          "sign": "Gemini",
+          "degree": 3.3766,
+          "retrograde": true,
+          "speed": -0.0416
+        },
+        "neptune": {
+          "longitude": 1.6408,
+          "sign": "Aries",
+          "degree": 1.6408,
+          "retrograde": true,
+          "speed": -0.00568
+        },
+        "pluto": {
+          "longitude": 303.602,
+          "sign": "Aquarius",
+          "degree": 3.602,
+          "retrograde": false,
+          "speed": 0.02137
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "moon",
+          "planet_b": "uranus",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.16
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.23
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.39
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.68
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "neptune",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 1.57
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.74
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 1.76
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.96
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "jupiter",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.35
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 2.92
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.48
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.39
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "pluto",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 4.39
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.61
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 4.78
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "jupiter",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 5.83
+        }
+      ]
+    },
+    {
+      "hour": 3,
+      "datetime": "2026-12-03T03:00:00Z",
+      "headline": "Moon trines Pluto",
+      "summary": "The Waning Crescent Moon supports rest, reflection, and quiet completion. The Moon in Libra highlights balance, diplomacy, aesthetics, and relationship awareness. Saturn is retrograde, emphasizing review around responsibility, limits, discipline, and commitments. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Neptune is retrograde, clarifying dreams, ideals, illusions, and spiritual sensitivity. Moon trines Pluto, creating ease, flow, and natural support between their themes. Uranus trines Pluto, creating ease, flow, and natural support between their themes.",
+      "moon_phase": "Waning Crescent",
+      "moon_sign": "Libra",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": false,
+        "saturn_retrograde": true,
+        "uranus_retrograde": true,
+        "neptune_retrograde": true,
+        "pluto_retrograde": false,
+        "full_moon": false,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 250.9458,
+          "sign": "Sagittarius",
+          "degree": 10.9458,
+          "retrograde": false,
+          "speed": 1.01411
+        },
+        "moon": {
+          "longitude": 183.7514,
+          "sign": "Libra",
+          "degree": 3.7514,
+          "retrograde": false,
+          "speed": 12.94368
+        },
+        "mercury": {
+          "longitude": 235.1614,
+          "sign": "Scorpio",
+          "degree": 25.1614,
+          "retrograde": false,
+          "speed": 1.48107
+        },
+        "venus": {
+          "longitude": 209.2417,
+          "sign": "Libra",
+          "degree": 29.2417,
+          "retrograde": false,
+          "speed": 0.60944
+        },
+        "mars": {
+          "longitude": 152.7094,
+          "sign": "Virgo",
+          "degree": 2.7094,
+          "retrograde": false,
+          "speed": 0.35845
+        },
+        "jupiter": {
+          "longitude": 146.8643,
+          "sign": "Leo",
+          "degree": 26.8643,
+          "retrograde": false,
+          "speed": 0.03213
+        },
+        "saturn": {
+          "longitude": 7.9875,
+          "sign": "Aries",
+          "degree": 7.9875,
+          "retrograde": true,
+          "speed": -0.01432
+        },
+        "uranus": {
+          "longitude": 63.3749,
+          "sign": "Gemini",
+          "degree": 3.3749,
+          "retrograde": true,
+          "speed": -0.04159
+        },
+        "neptune": {
+          "longitude": 1.6405,
+          "sign": "Aries",
+          "degree": 1.6405,
+          "retrograde": true,
+          "speed": -0.00565
+        },
+        "pluto": {
+          "longitude": 303.6029,
+          "sign": "Aquarius",
+          "degree": 3.6029,
+          "retrograde": false,
+          "speed": 0.02138
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "moon",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.15
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.23
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "uranus",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.38
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.67
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 1.7
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.73
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.96
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "neptune",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 2.11
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "jupiter",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.38
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 2.96
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.47
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 4.24
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "pluto",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 4.36
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.38
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.61
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "jupiter",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 5.85
+        }
+      ]
+    },
+    {
+      "hour": 4,
+      "datetime": "2026-12-03T04:00:00Z",
+      "headline": "Uranus trines Pluto",
+      "summary": "The Waning Crescent Moon supports rest, reflection, and quiet completion. The Moon in Libra highlights balance, diplomacy, aesthetics, and relationship awareness. Saturn is retrograde, emphasizing review around responsibility, limits, discipline, and commitments. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Neptune is retrograde, clarifying dreams, ideals, illusions, and spiritual sensitivity. Uranus trines Pluto, creating ease, flow, and natural support between their themes. Mars squares Uranus, adding friction that asks for action, adjustment, or honesty.",
+      "moon_phase": "Waning Crescent",
+      "moon_sign": "Libra",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": false,
+        "saturn_retrograde": true,
+        "uranus_retrograde": true,
+        "neptune_retrograde": true,
+        "pluto_retrograde": false,
+        "full_moon": false,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 250.9881,
+          "sign": "Sagittarius",
+          "degree": 10.9881,
+          "retrograde": false,
+          "speed": 1.01412
+        },
+        "moon": {
+          "longitude": 184.2905,
+          "sign": "Libra",
+          "degree": 4.2905,
+          "retrograde": false,
+          "speed": 12.93282
+        },
+        "mercury": {
+          "longitude": 235.2231,
+          "sign": "Scorpio",
+          "degree": 25.2231,
+          "retrograde": false,
+          "speed": 1.48157
+        },
+        "venus": {
+          "longitude": 209.2671,
+          "sign": "Libra",
+          "degree": 29.2671,
+          "retrograde": false,
+          "speed": 0.61038
+        },
+        "mars": {
+          "longitude": 152.7244,
+          "sign": "Virgo",
+          "degree": 2.7244,
+          "retrograde": false,
+          "speed": 0.35819
+        },
+        "jupiter": {
+          "longitude": 146.8657,
+          "sign": "Leo",
+          "degree": 26.8657,
+          "retrograde": false,
+          "speed": 0.032
+        },
+        "saturn": {
+          "longitude": 7.9869,
+          "sign": "Aries",
+          "degree": 7.9869,
+          "retrograde": true,
+          "speed": -0.01425
+        },
+        "uranus": {
+          "longitude": 63.3732,
+          "sign": "Gemini",
+          "degree": 3.3732,
+          "retrograde": true,
+          "speed": -0.04159
+        },
+        "neptune": {
+          "longitude": 1.6403,
+          "sign": "Aries",
+          "degree": 1.6403,
+          "retrograde": true,
+          "speed": -0.00563
+        },
+        "pluto": {
+          "longitude": 303.6038,
+          "sign": "Aquarius",
+          "degree": 3.6038,
+          "retrograde": false,
+          "speed": 0.0214
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.23
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.65
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.69
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "uranus",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.92
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 1.64
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.73
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.96
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "jupiter",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.4
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "neptune",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 2.65
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 3.0
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.46
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 3.7
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "pluto",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 4.34
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.38
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.61
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "jupiter",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 5.86
+        }
+      ]
+    },
+    {
+      "hour": 5,
+      "datetime": "2026-12-03T05:00:00Z",
+      "headline": "Uranus trines Pluto",
+      "summary": "The Waning Crescent Moon supports rest, reflection, and quiet completion. The Moon in Libra highlights balance, diplomacy, aesthetics, and relationship awareness. Saturn is retrograde, emphasizing review around responsibility, limits, discipline, and commitments. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Neptune is retrograde, clarifying dreams, ideals, illusions, and spiritual sensitivity. Uranus trines Pluto, creating ease, flow, and natural support between their themes. Mars squares Uranus, adding friction that asks for action, adjustment, or honesty.",
+      "moon_phase": "Waning Crescent",
+      "moon_sign": "Libra",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": false,
+        "saturn_retrograde": true,
+        "uranus_retrograde": true,
+        "neptune_retrograde": true,
+        "pluto_retrograde": false,
+        "full_moon": false,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 251.0303,
+          "sign": "Sagittarius",
+          "degree": 11.0303,
+          "retrograde": false,
+          "speed": 1.01414
+        },
+        "moon": {
+          "longitude": 184.8291,
+          "sign": "Libra",
+          "degree": 4.8291,
+          "retrograde": false,
+          "speed": 12.92205
+        },
+        "mercury": {
+          "longitude": 235.2849,
+          "sign": "Scorpio",
+          "degree": 25.2849,
+          "retrograde": false,
+          "speed": 1.48206
+        },
+        "venus": {
+          "longitude": 209.2926,
+          "sign": "Libra",
+          "degree": 29.2926,
+          "retrograde": false,
+          "speed": 0.61132
+        },
+        "mars": {
+          "longitude": 152.7393,
+          "sign": "Virgo",
+          "degree": 2.7393,
+          "retrograde": false,
+          "speed": 0.35794
+        },
+        "jupiter": {
+          "longitude": 146.867,
+          "sign": "Leo",
+          "degree": 26.867,
+          "retrograde": false,
+          "speed": 0.03187
+        },
+        "saturn": {
+          "longitude": 7.9863,
+          "sign": "Aries",
+          "degree": 7.9863,
+          "retrograde": true,
+          "speed": -0.01417
+        },
+        "uranus": {
+          "longitude": 63.3714,
+          "sign": "Gemini",
+          "degree": 3.3714,
+          "retrograde": true,
+          "speed": -0.04158
+        },
+        "neptune": {
+          "longitude": 1.6401,
+          "sign": "Aries",
+          "degree": 1.6401,
+          "retrograde": true,
+          "speed": -0.0056
+        },
+        "pluto": {
+          "longitude": 303.6047,
+          "sign": "Aquarius",
+          "degree": 3.6047,
+          "retrograde": false,
+          "speed": 0.02141
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.23
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.63
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.22
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "uranus",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.46
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 1.58
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.73
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.96
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "jupiter",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.43
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 3.04
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 3.16
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "neptune",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 3.19
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.45
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "pluto",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 4.31
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.38
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.61
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "jupiter",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 5.87
+        }
+      ]
+    },
+    {
+      "hour": 6,
+      "datetime": "2026-12-03T06:00:00Z",
+      "headline": "Uranus trines Pluto",
+      "summary": "The Waning Crescent Moon supports rest, reflection, and quiet completion. The Moon in Libra highlights balance, diplomacy, aesthetics, and relationship awareness. Saturn is retrograde, emphasizing review around responsibility, limits, discipline, and commitments. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Neptune is retrograde, clarifying dreams, ideals, illusions, and spiritual sensitivity. Uranus trines Pluto, creating ease, flow, and natural support between their themes. Mars squares Uranus, adding friction that asks for action, adjustment, or honesty.",
+      "moon_phase": "Waning Crescent",
+      "moon_sign": "Libra",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": false,
+        "saturn_retrograde": true,
+        "uranus_retrograde": true,
+        "neptune_retrograde": true,
+        "pluto_retrograde": false,
+        "full_moon": false,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 251.0726,
+          "sign": "Sagittarius",
+          "degree": 11.0726,
+          "retrograde": false,
+          "speed": 1.01415
+        },
+        "moon": {
+          "longitude": 185.3673,
+          "sign": "Libra",
+          "degree": 5.3673,
+          "retrograde": false,
+          "speed": 12.91136
+        },
+        "mercury": {
+          "longitude": 235.3466,
+          "sign": "Scorpio",
+          "degree": 25.3466,
+          "retrograde": false,
+          "speed": 1.48256
+        },
+        "venus": {
+          "longitude": 209.3181,
+          "sign": "Libra",
+          "degree": 29.3181,
+          "retrograde": false,
+          "speed": 0.61226
+        },
+        "mars": {
+          "longitude": 152.7542,
+          "sign": "Virgo",
+          "degree": 2.7542,
+          "retrograde": false,
+          "speed": 0.35768
+        },
+        "jupiter": {
+          "longitude": 146.8683,
+          "sign": "Leo",
+          "degree": 26.8683,
+          "retrograde": false,
+          "speed": 0.03174
+        },
+        "saturn": {
+          "longitude": 7.9857,
+          "sign": "Aries",
+          "degree": 7.9857,
+          "retrograde": true,
+          "speed": -0.0141
+        },
+        "uranus": {
+          "longitude": 63.3697,
+          "sign": "Gemini",
+          "degree": 3.3697,
+          "retrograde": true,
+          "speed": -0.04158
+        },
+        "neptune": {
+          "longitude": 1.6398,
+          "sign": "Aries",
+          "degree": 1.6398,
+          "retrograde": true,
+          "speed": -0.00558
+        },
+        "pluto": {
+          "longitude": 303.6056,
+          "sign": "Aquarius",
+          "degree": 3.6056,
+          "retrograde": false,
+          "speed": 0.02143
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.24
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.62
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 1.52
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.73
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.76
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.97
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "uranus",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 2.0
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "jupiter",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.45
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 2.62
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 3.09
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.44
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "neptune",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 3.73
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "pluto",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 4.29
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.38
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.62
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "moon",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 5.71
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "jupiter",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 5.89
+        }
+      ]
+    },
+    {
+      "hour": 7,
+      "datetime": "2026-12-03T07:00:00Z",
+      "headline": "Uranus trines Pluto",
+      "summary": "The Waning Crescent Moon supports rest, reflection, and quiet completion. The Moon in Libra highlights balance, diplomacy, aesthetics, and relationship awareness. Saturn is retrograde, emphasizing review around responsibility, limits, discipline, and commitments. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Neptune is retrograde, clarifying dreams, ideals, illusions, and spiritual sensitivity. Uranus trines Pluto, creating ease, flow, and natural support between their themes. Mars squares Uranus, adding friction that asks for action, adjustment, or honesty.",
+      "moon_phase": "Waning Crescent",
+      "moon_sign": "Libra",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": false,
+        "saturn_retrograde": true,
+        "uranus_retrograde": true,
+        "neptune_retrograde": true,
+        "pluto_retrograde": false,
+        "full_moon": false,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 251.1148,
+          "sign": "Sagittarius",
+          "degree": 11.1148,
+          "retrograde": false,
+          "speed": 1.01417
+        },
+        "moon": {
+          "longitude": 185.9051,
+          "sign": "Libra",
+          "degree": 5.9051,
+          "retrograde": false,
+          "speed": 12.90074
+        },
+        "mercury": {
+          "longitude": 235.4084,
+          "sign": "Scorpio",
+          "degree": 25.4084,
+          "retrograde": false,
+          "speed": 1.48305
+        },
+        "venus": {
+          "longitude": 209.3436,
+          "sign": "Libra",
+          "degree": 29.3436,
+          "retrograde": false,
+          "speed": 0.6132
+        },
+        "mars": {
+          "longitude": 152.7691,
+          "sign": "Virgo",
+          "degree": 2.7691,
+          "retrograde": false,
+          "speed": 0.35742
+        },
+        "jupiter": {
+          "longitude": 146.8697,
+          "sign": "Leo",
+          "degree": 26.8697,
+          "retrograde": false,
+          "speed": 0.0316
+        },
+        "saturn": {
+          "longitude": 7.9851,
+          "sign": "Aries",
+          "degree": 7.9851,
+          "retrograde": true,
+          "speed": -0.01402
+        },
+        "uranus": {
+          "longitude": 63.368,
+          "sign": "Gemini",
+          "degree": 3.368,
+          "retrograde": true,
+          "speed": -0.04157
+        },
+        "neptune": {
+          "longitude": 1.6396,
+          "sign": "Aries",
+          "degree": 1.6396,
+          "retrograde": true,
+          "speed": -0.00556
+        },
+        "pluto": {
+          "longitude": 303.6064,
+          "sign": "Aquarius",
+          "degree": 3.6064,
+          "retrograde": false,
+          "speed": 0.02144
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.24
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.6
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 1.46
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.73
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.97
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 2.08
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 2.3
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "jupiter",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.47
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "uranus",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 2.54
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 3.13
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.43
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "pluto",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 4.26
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "neptune",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 4.27
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.38
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.62
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "moon",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 5.21
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "jupiter",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 5.9
+        }
+      ]
+    },
+    {
+      "hour": 8,
+      "datetime": "2026-12-03T08:00:00Z",
+      "headline": "Uranus trines Pluto",
+      "summary": "The Waning Crescent Moon supports rest, reflection, and quiet completion. The Moon in Libra highlights balance, diplomacy, aesthetics, and relationship awareness. Saturn is retrograde, emphasizing review around responsibility, limits, discipline, and commitments. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Neptune is retrograde, clarifying dreams, ideals, illusions, and spiritual sensitivity. Uranus trines Pluto, creating ease, flow, and natural support between their themes. Mars squares Uranus, adding friction that asks for action, adjustment, or honesty.",
+      "moon_phase": "Waning Crescent",
+      "moon_sign": "Libra",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": false,
+        "saturn_retrograde": true,
+        "uranus_retrograde": true,
+        "neptune_retrograde": true,
+        "pluto_retrograde": false,
+        "full_moon": false,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 251.1571,
+          "sign": "Sagittarius",
+          "degree": 11.1571,
+          "retrograde": false,
+          "speed": 1.01419
+        },
+        "moon": {
+          "longitude": 186.4424,
+          "sign": "Libra",
+          "degree": 6.4424,
+          "retrograde": false,
+          "speed": 12.89021
+        },
+        "mercury": {
+          "longitude": 235.4702,
+          "sign": "Scorpio",
+          "degree": 25.4702,
+          "retrograde": false,
+          "speed": 1.48353
+        },
+        "venus": {
+          "longitude": 209.3692,
+          "sign": "Libra",
+          "degree": 29.3692,
+          "retrograde": false,
+          "speed": 0.61413
+        },
+        "mars": {
+          "longitude": 152.784,
+          "sign": "Virgo",
+          "degree": 2.784,
+          "retrograde": false,
+          "speed": 0.35716
+        },
+        "jupiter": {
+          "longitude": 146.871,
+          "sign": "Leo",
+          "degree": 26.871,
+          "retrograde": false,
+          "speed": 0.03147
+        },
+        "saturn": {
+          "longitude": 7.9845,
+          "sign": "Aries",
+          "degree": 7.9845,
+          "retrograde": true,
+          "speed": -0.01395
+        },
+        "uranus": {
+          "longitude": 63.3662,
+          "sign": "Gemini",
+          "degree": 3.3662,
+          "retrograde": true,
+          "speed": -0.04157
+        },
+        "neptune": {
+          "longitude": 1.6394,
+          "sign": "Aries",
+          "degree": 1.6394,
+          "retrograde": true,
+          "speed": -0.00553
+        },
+        "pluto": {
+          "longitude": 303.6073,
+          "sign": "Aquarius",
+          "degree": 3.6073,
+          "retrograde": false,
+          "speed": 0.02146
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.24
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.58
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 1.4
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 1.54
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.73
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.97
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "jupiter",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.5
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 2.84
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "uranus",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 3.08
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 3.17
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.41
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "pluto",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 4.24
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.38
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.62
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "moon",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.71
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "neptune",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 4.8
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "jupiter",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 5.91
+        }
+      ]
+    },
+    {
+      "hour": 9,
+      "datetime": "2026-12-03T09:00:00Z",
+      "headline": "Uranus trines Pluto",
+      "summary": "The Waning Crescent Moon supports rest, reflection, and quiet completion. The Moon in Libra highlights balance, diplomacy, aesthetics, and relationship awareness. Saturn is retrograde, emphasizing review around responsibility, limits, discipline, and commitments. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Neptune is retrograde, clarifying dreams, ideals, illusions, and spiritual sensitivity. Uranus trines Pluto, creating ease, flow, and natural support between their themes. Mars squares Uranus, adding friction that asks for action, adjustment, or honesty.",
+      "moon_phase": "Waning Crescent",
+      "moon_sign": "Libra",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": false,
+        "saturn_retrograde": true,
+        "uranus_retrograde": true,
+        "neptune_retrograde": true,
+        "pluto_retrograde": false,
+        "full_moon": false,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 251.1994,
+          "sign": "Sagittarius",
+          "degree": 11.1994,
+          "retrograde": false,
+          "speed": 1.0142
+        },
+        "moon": {
+          "longitude": 186.9792,
+          "sign": "Libra",
+          "degree": 6.9792,
+          "retrograde": false,
+          "speed": 12.87976
+        },
+        "mercury": {
+          "longitude": 235.532,
+          "sign": "Scorpio",
+          "degree": 25.532,
+          "retrograde": false,
+          "speed": 1.48401
+        },
+        "venus": {
+          "longitude": 209.3948,
+          "sign": "Libra",
+          "degree": 29.3948,
+          "retrograde": false,
+          "speed": 0.61507
+        },
+        "mars": {
+          "longitude": 152.7989,
+          "sign": "Virgo",
+          "degree": 2.7989,
+          "retrograde": false,
+          "speed": 0.3569
+        },
+        "jupiter": {
+          "longitude": 146.8723,
+          "sign": "Leo",
+          "degree": 26.8723,
+          "retrograde": false,
+          "speed": 0.03134
+        },
+        "saturn": {
+          "longitude": 7.9839,
+          "sign": "Aries",
+          "degree": 7.9839,
+          "retrograde": true,
+          "speed": -0.01388
+        },
+        "uranus": {
+          "longitude": 63.3645,
+          "sign": "Gemini",
+          "degree": 3.3645,
+          "retrograde": true,
+          "speed": -0.04156
+        },
+        "neptune": {
+          "longitude": 1.6391,
+          "sign": "Aries",
+          "degree": 1.6391,
+          "retrograde": true,
+          "speed": -0.00551
+        },
+        "pluto": {
+          "longitude": 303.6082,
+          "sign": "Aquarius",
+          "degree": 3.6082,
+          "retrograde": false,
+          "speed": 0.02147
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.24
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.57
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 1.0
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 1.34
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.73
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.97
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "jupiter",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.52
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 3.22
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 3.37
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.4
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "uranus",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 3.61
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "pluto",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 4.21
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "moon",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.22
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.38
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.62
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "neptune",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 5.34
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "jupiter",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 5.93
+        }
+      ]
+    },
+    {
+      "hour": 10,
+      "datetime": "2026-12-03T10:00:00Z",
+      "headline": "Uranus trines Pluto",
+      "summary": "The Waning Crescent Moon supports rest, reflection, and quiet completion. The Moon in Libra highlights balance, diplomacy, aesthetics, and relationship awareness. Saturn is retrograde, emphasizing review around responsibility, limits, discipline, and commitments. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Neptune is retrograde, clarifying dreams, ideals, illusions, and spiritual sensitivity. Uranus trines Pluto, creating ease, flow, and natural support between their themes. Moon opposes Saturn, highlighting polarity, projection, and the need for balance.",
+      "moon_phase": "Waning Crescent",
+      "moon_sign": "Libra",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": false,
+        "saturn_retrograde": true,
+        "uranus_retrograde": true,
+        "neptune_retrograde": true,
+        "pluto_retrograde": false,
+        "full_moon": false,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 251.2416,
+          "sign": "Sagittarius",
+          "degree": 11.2416,
+          "retrograde": false,
+          "speed": 1.01422
+        },
+        "moon": {
+          "longitude": 187.5157,
+          "sign": "Libra",
+          "degree": 7.5157,
+          "retrograde": false,
+          "speed": 12.86939
+        },
+        "mercury": {
+          "longitude": 235.5939,
+          "sign": "Scorpio",
+          "degree": 25.5939,
+          "retrograde": false,
+          "speed": 1.48449
+        },
+        "venus": {
+          "longitude": 209.4204,
+          "sign": "Libra",
+          "degree": 29.4204,
+          "retrograde": false,
+          "speed": 0.616
+        },
+        "mars": {
+          "longitude": 152.8137,
+          "sign": "Virgo",
+          "degree": 2.8137,
+          "retrograde": false,
+          "speed": 0.35664
+        },
+        "jupiter": {
+          "longitude": 146.8736,
+          "sign": "Leo",
+          "degree": 26.8736,
+          "retrograde": false,
+          "speed": 0.03121
+        },
+        "saturn": {
+          "longitude": 7.9834,
+          "sign": "Aries",
+          "degree": 7.9834,
+          "retrograde": true,
+          "speed": -0.0138
+        },
+        "uranus": {
+          "longitude": 63.3628,
+          "sign": "Gemini",
+          "degree": 3.3628,
+          "retrograde": true,
+          "speed": -0.04155
+        },
+        "neptune": {
+          "longitude": 1.6389,
+          "sign": "Aries",
+          "degree": 1.6389,
+          "retrograde": true,
+          "speed": -0.00549
+        },
+        "pluto": {
+          "longitude": 303.6091,
+          "sign": "Aquarius",
+          "degree": 3.6091,
+          "retrograde": false,
+          "speed": 0.02149
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.25
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 0.47
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.55
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 1.28
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.72
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.97
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "jupiter",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.55
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 3.26
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.39
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "moon",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.73
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 3.91
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "uranus",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 4.15
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "pluto",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 4.19
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.37
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.62
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "neptune",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 5.88
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "jupiter",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 5.94
+        }
+      ]
+    },
+    {
+      "hour": 11,
+      "datetime": "2026-12-03T11:00:00Z",
+      "headline": "Moon opposes Saturn",
+      "summary": "The Waning Crescent Moon supports rest, reflection, and quiet completion. The Moon in Libra highlights balance, diplomacy, aesthetics, and relationship awareness. Saturn is retrograde, emphasizing review around responsibility, limits, discipline, and commitments. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Neptune is retrograde, clarifying dreams, ideals, illusions, and spiritual sensitivity. Moon opposes Saturn, highlighting polarity, projection, and the need for balance. Uranus trines Pluto, creating ease, flow, and natural support between their themes.",
+      "moon_phase": "Waning Crescent",
+      "moon_sign": "Libra",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": false,
+        "saturn_retrograde": true,
+        "uranus_retrograde": true,
+        "neptune_retrograde": true,
+        "pluto_retrograde": false,
+        "full_moon": false,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 251.2839,
+          "sign": "Sagittarius",
+          "degree": 11.2839,
+          "retrograde": false,
+          "speed": 1.01424
+        },
+        "moon": {
+          "longitude": 188.0517,
+          "sign": "Libra",
+          "degree": 8.0517,
+          "retrograde": false,
+          "speed": 12.8591
+        },
+        "mercury": {
+          "longitude": 235.6557,
+          "sign": "Scorpio",
+          "degree": 25.6557,
+          "retrograde": false,
+          "speed": 1.48497
+        },
+        "venus": {
+          "longitude": 209.4461,
+          "sign": "Libra",
+          "degree": 29.4461,
+          "retrograde": false,
+          "speed": 0.61693
+        },
+        "mars": {
+          "longitude": 152.8286,
+          "sign": "Virgo",
+          "degree": 2.8286,
+          "retrograde": false,
+          "speed": 0.35638
+        },
+        "jupiter": {
+          "longitude": 146.8749,
+          "sign": "Leo",
+          "degree": 26.8749,
+          "retrograde": false,
+          "speed": 0.03107
+        },
+        "saturn": {
+          "longitude": 7.9828,
+          "sign": "Aries",
+          "degree": 7.9828,
+          "retrograde": true,
+          "speed": -0.01373
+        },
+        "uranus": {
+          "longitude": 63.361,
+          "sign": "Gemini",
+          "degree": 3.361,
+          "retrograde": true,
+          "speed": -0.04155
+        },
+        "neptune": {
+          "longitude": 1.6387,
+          "sign": "Aries",
+          "degree": 1.6387,
+          "retrograde": true,
+          "speed": -0.00546
+        },
+        "pluto": {
+          "longitude": 303.61,
+          "sign": "Aquarius",
+          "degree": 3.61,
+          "retrograde": false,
+          "speed": 0.02151
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 0.07
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.25
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.53
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 1.22
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.72
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.97
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "jupiter",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.57
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "moon",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.23
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 3.3
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.38
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "pluto",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 4.16
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.37
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 4.44
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.62
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "uranus",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 4.69
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "jupiter",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 5.95
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.98
+        }
+      ]
+    },
+    {
+      "hour": 12,
+      "datetime": "2026-12-03T12:00:00Z",
+      "headline": "Uranus trines Pluto",
+      "summary": "The Waning Crescent Moon supports rest, reflection, and quiet completion. The Moon in Libra highlights balance, diplomacy, aesthetics, and relationship awareness. Saturn is retrograde, emphasizing review around responsibility, limits, discipline, and commitments. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Neptune is retrograde, clarifying dreams, ideals, illusions, and spiritual sensitivity. Uranus trines Pluto, creating ease, flow, and natural support between their themes. Mars squares Uranus, adding friction that asks for action, adjustment, or honesty.",
+      "moon_phase": "Waning Crescent",
+      "moon_sign": "Libra",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": false,
+        "saturn_retrograde": true,
+        "uranus_retrograde": true,
+        "neptune_retrograde": true,
+        "pluto_retrograde": false,
+        "full_moon": false,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 251.3261,
+          "sign": "Sagittarius",
+          "degree": 11.3261,
+          "retrograde": false,
+          "speed": 1.01425
+        },
+        "moon": {
+          "longitude": 188.5873,
+          "sign": "Libra",
+          "degree": 8.5873,
+          "retrograde": false,
+          "speed": 12.84889
+        },
+        "mercury": {
+          "longitude": 235.7176,
+          "sign": "Scorpio",
+          "degree": 25.7176,
+          "retrograde": false,
+          "speed": 1.48544
+        },
+        "venus": {
+          "longitude": 209.4718,
+          "sign": "Libra",
+          "degree": 29.4718,
+          "retrograde": false,
+          "speed": 0.61786
+        },
+        "mars": {
+          "longitude": 152.8434,
+          "sign": "Virgo",
+          "degree": 2.8434,
+          "retrograde": false,
+          "speed": 0.35612
+        },
+        "jupiter": {
+          "longitude": 146.8762,
+          "sign": "Leo",
+          "degree": 26.8762,
+          "retrograde": false,
+          "speed": 0.03094
+        },
+        "saturn": {
+          "longitude": 7.9822,
+          "sign": "Aries",
+          "degree": 7.9822,
+          "retrograde": true,
+          "speed": -0.01365
+        },
+        "uranus": {
+          "longitude": 63.3593,
+          "sign": "Gemini",
+          "degree": 3.3593,
+          "retrograde": true,
+          "speed": -0.04154
+        },
+        "neptune": {
+          "longitude": 1.6384,
+          "sign": "Aries",
+          "degree": 1.6384,
+          "retrograde": true,
+          "speed": -0.00544
+        },
+        "pluto": {
+          "longitude": 303.6109,
+          "sign": "Aquarius",
+          "degree": 3.6109,
+          "retrograde": false,
+          "speed": 0.02152
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.25
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.52
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 0.61
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 1.16
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.72
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.97
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "jupiter",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.6
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "moon",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.74
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 3.34
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.37
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "pluto",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 4.14
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.37
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.62
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 4.98
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "uranus",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.23
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.92
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "jupiter",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 5.97
+        }
+      ]
+    },
+    {
+      "hour": 13,
+      "datetime": "2026-12-03T13:00:00Z",
+      "headline": "Uranus trines Pluto",
+      "summary": "The Waning Crescent Moon supports rest, reflection, and quiet completion. The Moon in Libra highlights balance, diplomacy, aesthetics, and relationship awareness. Saturn is retrograde, emphasizing review around responsibility, limits, discipline, and commitments. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Neptune is retrograde, clarifying dreams, ideals, illusions, and spiritual sensitivity. Uranus trines Pluto, creating ease, flow, and natural support between their themes. Mars squares Uranus, adding friction that asks for action, adjustment, or honesty.",
+      "moon_phase": "Waning Crescent",
+      "moon_sign": "Libra",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": false,
+        "saturn_retrograde": true,
+        "uranus_retrograde": true,
+        "neptune_retrograde": true,
+        "pluto_retrograde": false,
+        "full_moon": false,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 251.3684,
+          "sign": "Sagittarius",
+          "degree": 11.3684,
+          "retrograde": false,
+          "speed": 1.01427
+        },
+        "moon": {
+          "longitude": 189.1224,
+          "sign": "Libra",
+          "degree": 9.1224,
+          "retrograde": false,
+          "speed": 12.83875
+        },
+        "mercury": {
+          "longitude": 235.7795,
+          "sign": "Scorpio",
+          "degree": 25.7795,
+          "retrograde": false,
+          "speed": 1.48591
+        },
+        "venus": {
+          "longitude": 209.4976,
+          "sign": "Libra",
+          "degree": 29.4976,
+          "retrograde": false,
+          "speed": 0.61879
+        },
+        "mars": {
+          "longitude": 152.8582,
+          "sign": "Virgo",
+          "degree": 2.8582,
+          "retrograde": false,
+          "speed": 0.35586
+        },
+        "jupiter": {
+          "longitude": 146.8775,
+          "sign": "Leo",
+          "degree": 26.8775,
+          "retrograde": false,
+          "speed": 0.03081
+        },
+        "saturn": {
+          "longitude": 7.9817,
+          "sign": "Aries",
+          "degree": 7.9817,
+          "retrograde": true,
+          "speed": -0.01358
+        },
+        "uranus": {
+          "longitude": 63.3576,
+          "sign": "Gemini",
+          "degree": 3.3576,
+          "retrograde": true,
+          "speed": -0.04154
+        },
+        "neptune": {
+          "longitude": 1.6382,
+          "sign": "Aries",
+          "degree": 1.6382,
+          "retrograde": true,
+          "speed": -0.00542
+        },
+        "pluto": {
+          "longitude": 303.6118,
+          "sign": "Aquarius",
+          "degree": 3.6118,
+          "retrograde": false,
+          "speed": 0.02154
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.25
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.5
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 1.1
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 1.14
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.72
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.97
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "moon",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.25
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "jupiter",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.62
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.36
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 3.39
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "pluto",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 4.11
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.37
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.62
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.51
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "uranus",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.76
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.86
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "jupiter",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 5.98
+        }
+      ]
+    },
+    {
+      "hour": 14,
+      "datetime": "2026-12-03T14:00:00Z",
+      "headline": "Uranus trines Pluto",
+      "summary": "The Waning Crescent Moon supports rest, reflection, and quiet completion. The Moon in Libra highlights balance, diplomacy, aesthetics, and relationship awareness. Saturn is retrograde, emphasizing review around responsibility, limits, discipline, and commitments. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Neptune is retrograde, clarifying dreams, ideals, illusions, and spiritual sensitivity. Uranus trines Pluto, creating ease, flow, and natural support between their themes. Mars squares Uranus, adding friction that asks for action, adjustment, or honesty.",
+      "moon_phase": "Waning Crescent",
+      "moon_sign": "Libra",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": false,
+        "saturn_retrograde": true,
+        "uranus_retrograde": true,
+        "neptune_retrograde": true,
+        "pluto_retrograde": false,
+        "full_moon": false,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 251.4107,
+          "sign": "Sagittarius",
+          "degree": 11.4107,
+          "retrograde": false,
+          "speed": 1.01429
+        },
+        "moon": {
+          "longitude": 189.6572,
+          "sign": "Libra",
+          "degree": 9.6572,
+          "retrograde": false,
+          "speed": 12.82869
+        },
+        "mercury": {
+          "longitude": 235.8415,
+          "sign": "Scorpio",
+          "degree": 25.8415,
+          "retrograde": false,
+          "speed": 1.48637
+        },
+        "venus": {
+          "longitude": 209.5234,
+          "sign": "Libra",
+          "degree": 29.5234,
+          "retrograde": false,
+          "speed": 0.61971
+        },
+        "mars": {
+          "longitude": 152.8731,
+          "sign": "Virgo",
+          "degree": 2.8731,
+          "retrograde": false,
+          "speed": 0.3556
+        },
+        "jupiter": {
+          "longitude": 146.8787,
+          "sign": "Leo",
+          "degree": 26.8787,
+          "retrograde": false,
+          "speed": 0.03068
+        },
+        "saturn": {
+          "longitude": 7.9811,
+          "sign": "Aries",
+          "degree": 7.9811,
+          "retrograde": true,
+          "speed": -0.0135
+        },
+        "uranus": {
+          "longitude": 63.3559,
+          "sign": "Gemini",
+          "degree": 3.3559,
+          "retrograde": true,
+          "speed": -0.04153
+        },
+        "neptune": {
+          "longitude": 1.638,
+          "sign": "Aries",
+          "degree": 1.638,
+          "retrograde": true,
+          "speed": -0.00539
+        },
+        "pluto": {
+          "longitude": 303.6127,
+          "sign": "Aquarius",
+          "degree": 3.6127,
+          "retrograde": false,
+          "speed": 0.02155
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.26
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.48
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 1.04
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 1.68
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.72
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "moon",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.75
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.97
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "jupiter",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.64
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.35
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 3.43
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "pluto",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 4.09
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.37
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.63
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.8
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "jupiter",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 5.99
+        }
+      ]
+    },
+    {
+      "hour": 15,
+      "datetime": "2026-12-03T15:00:00Z",
+      "headline": "Uranus trines Pluto",
+      "summary": "The Waning Crescent Moon supports rest, reflection, and quiet completion. The Moon in Libra highlights balance, diplomacy, aesthetics, and relationship awareness. Saturn is retrograde, emphasizing review around responsibility, limits, discipline, and commitments. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Neptune is retrograde, clarifying dreams, ideals, illusions, and spiritual sensitivity. Uranus trines Pluto, creating ease, flow, and natural support between their themes. Mars squares Uranus, adding friction that asks for action, adjustment, or honesty.",
+      "moon_phase": "Waning Crescent",
+      "moon_sign": "Libra",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": false,
+        "saturn_retrograde": true,
+        "uranus_retrograde": true,
+        "neptune_retrograde": true,
+        "pluto_retrograde": false,
+        "full_moon": false,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 251.4529,
+          "sign": "Sagittarius",
+          "degree": 11.4529,
+          "retrograde": false,
+          "speed": 1.0143
+        },
+        "moon": {
+          "longitude": 190.1915,
+          "sign": "Libra",
+          "degree": 10.1915,
+          "retrograde": false,
+          "speed": 12.81871
+        },
+        "mercury": {
+          "longitude": 235.9034,
+          "sign": "Scorpio",
+          "degree": 25.9034,
+          "retrograde": false,
+          "speed": 1.48684
+        },
+        "venus": {
+          "longitude": 209.5493,
+          "sign": "Libra",
+          "degree": 29.5493,
+          "retrograde": false,
+          "speed": 0.62064
+        },
+        "mars": {
+          "longitude": 152.8879,
+          "sign": "Virgo",
+          "degree": 2.8879,
+          "retrograde": false,
+          "speed": 0.35534
+        },
+        "jupiter": {
+          "longitude": 146.88,
+          "sign": "Leo",
+          "degree": 26.88,
+          "retrograde": false,
+          "speed": 0.03054
+        },
+        "saturn": {
+          "longitude": 7.9805,
+          "sign": "Aries",
+          "degree": 7.9805,
+          "retrograde": true,
+          "speed": -0.01343
+        },
+        "uranus": {
+          "longitude": 63.3541,
+          "sign": "Gemini",
+          "degree": 3.3541,
+          "retrograde": true,
+          "speed": -0.04153
+        },
+        "neptune": {
+          "longitude": 1.6378,
+          "sign": "Aries",
+          "degree": 1.6378,
+          "retrograde": true,
+          "speed": -0.00537
+        },
+        "pluto": {
+          "longitude": 303.6136,
+          "sign": "Aquarius",
+          "degree": 3.6136,
+          "retrograde": false,
+          "speed": 0.02157
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.26
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.47
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.98
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "moon",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.26
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.72
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.98
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 2.21
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "jupiter",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.67
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.34
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 3.47
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "pluto",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 4.06
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.37
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.63
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.73
+        }
+      ]
+    },
+    {
+      "hour": 16,
+      "datetime": "2026-12-03T16:00:00Z",
+      "headline": "Uranus trines Pluto",
+      "summary": "The Waning Crescent Moon supports rest, reflection, and quiet completion. The Moon in Libra highlights balance, diplomacy, aesthetics, and relationship awareness. Saturn is retrograde, emphasizing review around responsibility, limits, discipline, and commitments. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Neptune is retrograde, clarifying dreams, ideals, illusions, and spiritual sensitivity. Uranus trines Pluto, creating ease, flow, and natural support between their themes. Mars squares Uranus, adding friction that asks for action, adjustment, or honesty.",
+      "moon_phase": "Waning Crescent",
+      "moon_sign": "Libra",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": false,
+        "saturn_retrograde": true,
+        "uranus_retrograde": true,
+        "neptune_retrograde": true,
+        "pluto_retrograde": false,
+        "full_moon": false,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 251.4952,
+          "sign": "Sagittarius",
+          "degree": 11.4952,
+          "retrograde": false,
+          "speed": 1.01432
+        },
+        "moon": {
+          "longitude": 190.7254,
+          "sign": "Libra",
+          "degree": 10.7254,
+          "retrograde": false,
+          "speed": 12.80881
+        },
+        "mercury": {
+          "longitude": 235.9654,
+          "sign": "Scorpio",
+          "degree": 25.9654,
+          "retrograde": false,
+          "speed": 1.4873
+        },
+        "venus": {
+          "longitude": 209.5751,
+          "sign": "Libra",
+          "degree": 29.5751,
+          "retrograde": false,
+          "speed": 0.62156
+        },
+        "mars": {
+          "longitude": 152.9027,
+          "sign": "Virgo",
+          "degree": 2.9027,
+          "retrograde": false,
+          "speed": 0.35507
+        },
+        "jupiter": {
+          "longitude": 146.8813,
+          "sign": "Leo",
+          "degree": 26.8813,
+          "retrograde": false,
+          "speed": 0.03041
+        },
+        "saturn": {
+          "longitude": 7.98,
+          "sign": "Aries",
+          "degree": 7.98,
+          "retrograde": true,
+          "speed": -0.01335
+        },
+        "uranus": {
+          "longitude": 63.3524,
+          "sign": "Gemini",
+          "degree": 3.3524,
+          "retrograde": true,
+          "speed": -0.04152
+        },
+        "neptune": {
+          "longitude": 1.6375,
+          "sign": "Aries",
+          "degree": 1.6375,
+          "retrograde": true,
+          "speed": -0.00535
+        },
+        "pluto": {
+          "longitude": 303.6145,
+          "sign": "Aquarius",
+          "degree": 3.6145,
+          "retrograde": false,
+          "speed": 0.02158
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.26
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.45
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "moon",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 0.77
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.92
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.71
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.98
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "jupiter",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.69
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 2.75
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.33
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 3.52
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "pluto",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 4.04
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.37
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.63
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.67
+        }
+      ]
+    },
+    {
+      "hour": 17,
+      "datetime": "2026-12-03T17:00:00Z",
+      "headline": "Uranus trines Pluto",
+      "summary": "The Waning Crescent Moon supports rest, reflection, and quiet completion. The Moon in Libra highlights balance, diplomacy, aesthetics, and relationship awareness. Saturn is retrograde, emphasizing review around responsibility, limits, discipline, and commitments. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Neptune is retrograde, clarifying dreams, ideals, illusions, and spiritual sensitivity. Uranus trines Pluto, creating ease, flow, and natural support between their themes. Sun forms a sextile with Moon, opening cooperative opportunities with light effort.",
+      "moon_phase": "Waning Crescent",
+      "moon_sign": "Libra",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": false,
+        "saturn_retrograde": true,
+        "uranus_retrograde": true,
+        "neptune_retrograde": true,
+        "pluto_retrograde": false,
+        "full_moon": false,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 251.5375,
+          "sign": "Sagittarius",
+          "degree": 11.5375,
+          "retrograde": false,
+          "speed": 1.01433
+        },
+        "moon": {
+          "longitude": 191.2589,
+          "sign": "Libra",
+          "degree": 11.2589,
+          "retrograde": false,
+          "speed": 12.79899
+        },
+        "mercury": {
+          "longitude": 236.0273,
+          "sign": "Scorpio",
+          "degree": 26.0273,
+          "retrograde": false,
+          "speed": 1.48775
+        },
+        "venus": {
+          "longitude": 209.601,
+          "sign": "Libra",
+          "degree": 29.601,
+          "retrograde": false,
+          "speed": 0.62248
+        },
+        "mars": {
+          "longitude": 152.9175,
+          "sign": "Virgo",
+          "degree": 2.9175,
+          "retrograde": false,
+          "speed": 0.35481
+        },
+        "jupiter": {
+          "longitude": 146.8826,
+          "sign": "Leo",
+          "degree": 26.8826,
+          "retrograde": false,
+          "speed": 0.03028
+        },
+        "saturn": {
+          "longitude": 7.9794,
+          "sign": "Aries",
+          "degree": 7.9794,
+          "retrograde": true,
+          "speed": -0.01328
+        },
+        "uranus": {
+          "longitude": 63.3507,
+          "sign": "Gemini",
+          "degree": 3.3507,
+          "retrograde": true,
+          "speed": -0.04151
+        },
+        "neptune": {
+          "longitude": 1.6373,
+          "sign": "Aries",
+          "degree": 1.6373,
+          "retrograde": true,
+          "speed": -0.00532
+        },
+        "pluto": {
+          "longitude": 303.6154,
+          "sign": "Aquarius",
+          "degree": 3.6154,
+          "retrograde": false,
+          "speed": 0.0216
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.26
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "moon",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 0.28
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.43
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.86
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.71
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.98
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "jupiter",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.72
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 3.28
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.32
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 3.56
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "pluto",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 4.01
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.36
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.63
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.61
+        }
+      ]
+    },
+    {
+      "hour": 18,
+      "datetime": "2026-12-03T18:00:00Z",
+      "headline": "Sun sextiles Moon",
+      "summary": "The Waning Crescent Moon supports rest, reflection, and quiet completion. The Moon in Libra highlights balance, diplomacy, aesthetics, and relationship awareness. Saturn is retrograde, emphasizing review around responsibility, limits, discipline, and commitments. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Neptune is retrograde, clarifying dreams, ideals, illusions, and spiritual sensitivity. Sun forms a sextile with Moon, opening cooperative opportunities with light effort. Uranus trines Pluto, creating ease, flow, and natural support between their themes.",
+      "moon_phase": "Waning Crescent",
+      "moon_sign": "Libra",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": false,
+        "saturn_retrograde": true,
+        "uranus_retrograde": true,
+        "neptune_retrograde": true,
+        "pluto_retrograde": false,
+        "full_moon": false,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 251.5797,
+          "sign": "Sagittarius",
+          "degree": 11.5797,
+          "retrograde": false,
+          "speed": 1.01435
+        },
+        "moon": {
+          "longitude": 191.792,
+          "sign": "Libra",
+          "degree": 11.792,
+          "retrograde": false,
+          "speed": 12.78924
+        },
+        "mercury": {
+          "longitude": 236.0893,
+          "sign": "Scorpio",
+          "degree": 26.0893,
+          "retrograde": false,
+          "speed": 1.4882
+        },
+        "venus": {
+          "longitude": 209.627,
+          "sign": "Libra",
+          "degree": 29.627,
+          "retrograde": false,
+          "speed": 0.6234
+        },
+        "mars": {
+          "longitude": 152.9322,
+          "sign": "Virgo",
+          "degree": 2.9322,
+          "retrograde": false,
+          "speed": 0.35455
+        },
+        "jupiter": {
+          "longitude": 146.8838,
+          "sign": "Leo",
+          "degree": 26.8838,
+          "retrograde": false,
+          "speed": 0.03015
+        },
+        "saturn": {
+          "longitude": 7.9789,
+          "sign": "Aries",
+          "degree": 7.9789,
+          "retrograde": true,
+          "speed": -0.0132
+        },
+        "uranus": {
+          "longitude": 63.3489,
+          "sign": "Gemini",
+          "degree": 3.3489,
+          "retrograde": true,
+          "speed": -0.04151
+        },
+        "neptune": {
+          "longitude": 1.6371,
+          "sign": "Aries",
+          "degree": 1.6371,
+          "retrograde": true,
+          "speed": -0.0053
+        },
+        "pluto": {
+          "longitude": 303.6163,
+          "sign": "Aquarius",
+          "degree": 3.6163,
+          "retrograde": false,
+          "speed": 0.02161
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "sun",
+          "planet_b": "moon",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 0.21
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.27
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.42
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.79
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.71
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.98
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "jupiter",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.74
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.31
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 3.6
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 3.81
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "pluto",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 3.99
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.36
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.63
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.55
+        }
+      ]
+    },
+    {
+      "hour": 19,
+      "datetime": "2026-12-03T19:00:00Z",
+      "headline": "Uranus trines Pluto",
+      "summary": "The Waning Crescent Moon supports rest, reflection, and quiet completion. The Moon in Libra highlights balance, diplomacy, aesthetics, and relationship awareness. Saturn is retrograde, emphasizing review around responsibility, limits, discipline, and commitments. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Neptune is retrograde, clarifying dreams, ideals, illusions, and spiritual sensitivity. Uranus trines Pluto, creating ease, flow, and natural support between their themes. Mars squares Uranus, adding friction that asks for action, adjustment, or honesty.",
+      "moon_phase": "Waning Crescent",
+      "moon_sign": "Libra",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": false,
+        "saturn_retrograde": true,
+        "uranus_retrograde": true,
+        "neptune_retrograde": true,
+        "pluto_retrograde": false,
+        "full_moon": false,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 251.622,
+          "sign": "Sagittarius",
+          "degree": 11.622,
+          "retrograde": false,
+          "speed": 1.01437
+        },
+        "moon": {
+          "longitude": 192.3247,
+          "sign": "Libra",
+          "degree": 12.3247,
+          "retrograde": false,
+          "speed": 12.77957
+        },
+        "mercury": {
+          "longitude": 236.1514,
+          "sign": "Scorpio",
+          "degree": 26.1514,
+          "retrograde": false,
+          "speed": 1.48865
+        },
+        "venus": {
+          "longitude": 209.653,
+          "sign": "Libra",
+          "degree": 29.653,
+          "retrograde": false,
+          "speed": 0.62432
+        },
+        "mars": {
+          "longitude": 152.947,
+          "sign": "Virgo",
+          "degree": 2.947,
+          "retrograde": false,
+          "speed": 0.35429
+        },
+        "jupiter": {
+          "longitude": 146.8851,
+          "sign": "Leo",
+          "degree": 26.8851,
+          "retrograde": false,
+          "speed": 0.03001
+        },
+        "saturn": {
+          "longitude": 7.9783,
+          "sign": "Aries",
+          "degree": 7.9783,
+          "retrograde": true,
+          "speed": -0.01313
+        },
+        "uranus": {
+          "longitude": 63.3472,
+          "sign": "Gemini",
+          "degree": 3.3472,
+          "retrograde": true,
+          "speed": -0.0415
+        },
+        "neptune": {
+          "longitude": 1.6369,
+          "sign": "Aries",
+          "degree": 1.6369,
+          "retrograde": true,
+          "speed": -0.00527
+        },
+        "pluto": {
+          "longitude": 303.6172,
+          "sign": "Aquarius",
+          "degree": 3.6172,
+          "retrograde": false,
+          "speed": 0.02163
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.27
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.4
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "moon",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 0.7
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.73
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.71
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.98
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "jupiter",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.77
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.29
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 3.64
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "pluto",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 3.96
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 4.35
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.36
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.63
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.49
+        }
+      ]
+    },
+    {
+      "hour": 20,
+      "datetime": "2026-12-03T20:00:00Z",
+      "headline": "Uranus trines Pluto",
+      "summary": "The Waning Crescent Moon supports rest, reflection, and quiet completion. The Moon in Libra highlights balance, diplomacy, aesthetics, and relationship awareness. Saturn is retrograde, emphasizing review around responsibility, limits, discipline, and commitments. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Neptune is retrograde, clarifying dreams, ideals, illusions, and spiritual sensitivity. Uranus trines Pluto, creating ease, flow, and natural support between their themes. Mars squares Uranus, adding friction that asks for action, adjustment, or honesty.",
+      "moon_phase": "Waning Crescent",
+      "moon_sign": "Libra",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": false,
+        "saturn_retrograde": true,
+        "uranus_retrograde": true,
+        "neptune_retrograde": true,
+        "pluto_retrograde": false,
+        "full_moon": false,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 251.6642,
+          "sign": "Sagittarius",
+          "degree": 11.6642,
+          "retrograde": false,
+          "speed": 1.01438
+        },
+        "moon": {
+          "longitude": 192.857,
+          "sign": "Libra",
+          "degree": 12.857,
+          "retrograde": false,
+          "speed": 12.76997
+        },
+        "mercury": {
+          "longitude": 236.2134,
+          "sign": "Scorpio",
+          "degree": 26.2134,
+          "retrograde": false,
+          "speed": 1.4891
+        },
+        "venus": {
+          "longitude": 209.679,
+          "sign": "Libra",
+          "degree": 29.679,
+          "retrograde": false,
+          "speed": 0.62523
+        },
+        "mars": {
+          "longitude": 152.9618,
+          "sign": "Virgo",
+          "degree": 2.9618,
+          "retrograde": false,
+          "speed": 0.35403
+        },
+        "jupiter": {
+          "longitude": 146.8863,
+          "sign": "Leo",
+          "degree": 26.8863,
+          "retrograde": false,
+          "speed": 0.02988
+        },
+        "saturn": {
+          "longitude": 7.9778,
+          "sign": "Aries",
+          "degree": 7.9778,
+          "retrograde": true,
+          "speed": -0.01305
+        },
+        "uranus": {
+          "longitude": 63.3455,
+          "sign": "Gemini",
+          "degree": 3.3455,
+          "retrograde": true,
+          "speed": -0.04149
+        },
+        "neptune": {
+          "longitude": 1.6367,
+          "sign": "Aries",
+          "degree": 1.6367,
+          "retrograde": true,
+          "speed": -0.00525
+        },
+        "pluto": {
+          "longitude": 303.6181,
+          "sign": "Aquarius",
+          "degree": 3.6181,
+          "retrograde": false,
+          "speed": 0.02165
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.27
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.38
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.67
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "moon",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.19
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.71
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.98
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "jupiter",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.79
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.28
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 3.69
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "pluto",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 3.94
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.36
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.63
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 4.88
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.42
+        }
+      ]
+    },
+    {
+      "hour": 21,
+      "datetime": "2026-12-03T21:00:00Z",
+      "headline": "Uranus trines Pluto",
+      "summary": "The Waning Crescent Moon supports rest, reflection, and quiet completion. The Moon in Libra highlights balance, diplomacy, aesthetics, and relationship awareness. Saturn is retrograde, emphasizing review around responsibility, limits, discipline, and commitments. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Neptune is retrograde, clarifying dreams, ideals, illusions, and spiritual sensitivity. Uranus trines Pluto, creating ease, flow, and natural support between their themes. Mars squares Uranus, adding friction that asks for action, adjustment, or honesty.",
+      "moon_phase": "Waning Crescent",
+      "moon_sign": "Libra",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": false,
+        "saturn_retrograde": true,
+        "uranus_retrograde": true,
+        "neptune_retrograde": true,
+        "pluto_retrograde": false,
+        "full_moon": false,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 251.7065,
+          "sign": "Sagittarius",
+          "degree": 11.7065,
+          "retrograde": false,
+          "speed": 1.0144
+        },
+        "moon": {
+          "longitude": 193.3889,
+          "sign": "Libra",
+          "degree": 13.3889,
+          "retrograde": false,
+          "speed": 12.76044
+        },
+        "mercury": {
+          "longitude": 236.2754,
+          "sign": "Scorpio",
+          "degree": 26.2754,
+          "retrograde": false,
+          "speed": 1.48954
+        },
+        "venus": {
+          "longitude": 209.7051,
+          "sign": "Libra",
+          "degree": 29.7051,
+          "retrograde": false,
+          "speed": 0.62615
+        },
+        "mars": {
+          "longitude": 152.9765,
+          "sign": "Virgo",
+          "degree": 2.9765,
+          "retrograde": false,
+          "speed": 0.35376
+        },
+        "jupiter": {
+          "longitude": 146.8876,
+          "sign": "Leo",
+          "degree": 26.8876,
+          "retrograde": false,
+          "speed": 0.02975
+        },
+        "saturn": {
+          "longitude": 7.9772,
+          "sign": "Aries",
+          "degree": 7.9772,
+          "retrograde": true,
+          "speed": -0.01298
+        },
+        "uranus": {
+          "longitude": 63.3437,
+          "sign": "Gemini",
+          "degree": 3.3437,
+          "retrograde": true,
+          "speed": -0.04149
+        },
+        "neptune": {
+          "longitude": 1.6364,
+          "sign": "Aries",
+          "degree": 1.6364,
+          "retrograde": true,
+          "speed": -0.00523
+        },
+        "pluto": {
+          "longitude": 303.619,
+          "sign": "Aquarius",
+          "degree": 3.619,
+          "retrograde": false,
+          "speed": 0.02166
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.28
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.37
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.61
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "moon",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.68
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.71
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.98
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "jupiter",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.82
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.27
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 3.73
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "pluto",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 3.91
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.36
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.63
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.36
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 5.41
+        }
+      ]
+    },
+    {
+      "hour": 22,
+      "datetime": "2026-12-03T22:00:00Z",
+      "headline": "Uranus trines Pluto",
+      "summary": "The Waning Crescent Moon supports rest, reflection, and quiet completion. The Moon in Libra highlights balance, diplomacy, aesthetics, and relationship awareness. Saturn is retrograde, emphasizing review around responsibility, limits, discipline, and commitments. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Neptune is retrograde, clarifying dreams, ideals, illusions, and spiritual sensitivity. Uranus trines Pluto, creating ease, flow, and natural support between their themes. Mars squares Uranus, adding friction that asks for action, adjustment, or honesty.",
+      "moon_phase": "Waning Crescent",
+      "moon_sign": "Libra",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": false,
+        "saturn_retrograde": true,
+        "uranus_retrograde": true,
+        "neptune_retrograde": true,
+        "pluto_retrograde": false,
+        "full_moon": false,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 251.7488,
+          "sign": "Sagittarius",
+          "degree": 11.7488,
+          "retrograde": false,
+          "speed": 1.01442
+        },
+        "moon": {
+          "longitude": 193.9204,
+          "sign": "Libra",
+          "degree": 13.9204,
+          "retrograde": false,
+          "speed": 12.751
+        },
+        "mercury": {
+          "longitude": 236.3375,
+          "sign": "Scorpio",
+          "degree": 26.3375,
+          "retrograde": false,
+          "speed": 1.48998
+        },
+        "venus": {
+          "longitude": 209.7312,
+          "sign": "Libra",
+          "degree": 29.7312,
+          "retrograde": false,
+          "speed": 0.62706
+        },
+        "mars": {
+          "longitude": 152.9913,
+          "sign": "Virgo",
+          "degree": 2.9913,
+          "retrograde": false,
+          "speed": 0.3535
+        },
+        "jupiter": {
+          "longitude": 146.8888,
+          "sign": "Leo",
+          "degree": 26.8888,
+          "retrograde": false,
+          "speed": 0.02962
+        },
+        "saturn": {
+          "longitude": 7.9767,
+          "sign": "Aries",
+          "degree": 7.9767,
+          "retrograde": true,
+          "speed": -0.0129
+        },
+        "uranus": {
+          "longitude": 63.342,
+          "sign": "Gemini",
+          "degree": 3.342,
+          "retrograde": true,
+          "speed": -0.04148
+        },
+        "neptune": {
+          "longitude": 1.6362,
+          "sign": "Aries",
+          "degree": 1.6362,
+          "retrograde": true,
+          "speed": -0.0052
+        },
+        "pluto": {
+          "longitude": 303.6199,
+          "sign": "Aquarius",
+          "degree": 3.6199,
+          "retrograde": false,
+          "speed": 0.02168
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.28
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.35
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.55
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.71
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.98
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "moon",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.17
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "jupiter",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.84
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.26
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 3.77
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "pluto",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 3.89
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.36
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.63
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.3
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 5.94
+        }
+      ]
+    },
+    {
+      "hour": 23,
+      "datetime": "2026-12-03T23:00:00Z",
+      "headline": "Uranus trines Pluto",
+      "summary": "The Waning Crescent Moon supports rest, reflection, and quiet completion. The Moon in Libra highlights balance, diplomacy, aesthetics, and relationship awareness. Saturn is retrograde, emphasizing review around responsibility, limits, discipline, and commitments. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Neptune is retrograde, clarifying dreams, ideals, illusions, and spiritual sensitivity. Uranus trines Pluto, creating ease, flow, and natural support between their themes. Mars squares Uranus, adding friction that asks for action, adjustment, or honesty.",
+      "moon_phase": "Waning Crescent",
+      "moon_sign": "Libra",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": false,
+        "saturn_retrograde": true,
+        "uranus_retrograde": true,
+        "neptune_retrograde": true,
+        "pluto_retrograde": false,
+        "full_moon": false,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 251.791,
+          "sign": "Sagittarius",
+          "degree": 11.791,
+          "retrograde": false,
+          "speed": 1.01443
+        },
+        "moon": {
+          "longitude": 194.4515,
+          "sign": "Libra",
+          "degree": 14.4515,
+          "retrograde": false,
+          "speed": 12.74162
+        },
+        "mercury": {
+          "longitude": 236.3996,
+          "sign": "Scorpio",
+          "degree": 26.3996,
+          "retrograde": false,
+          "speed": 1.49041
+        },
+        "venus": {
+          "longitude": 209.7574,
+          "sign": "Libra",
+          "degree": 29.7574,
+          "retrograde": false,
+          "speed": 0.62798
+        },
+        "mars": {
+          "longitude": 153.006,
+          "sign": "Virgo",
+          "degree": 3.006,
+          "retrograde": false,
+          "speed": 0.35324
+        },
+        "jupiter": {
+          "longitude": 146.89,
+          "sign": "Leo",
+          "degree": 26.89,
+          "retrograde": false,
+          "speed": 0.02948
+        },
+        "saturn": {
+          "longitude": 7.9762,
+          "sign": "Aries",
+          "degree": 7.9762,
+          "retrograde": true,
+          "speed": -0.01283
+        },
+        "uranus": {
+          "longitude": 63.3403,
+          "sign": "Gemini",
+          "degree": 3.3403,
+          "retrograde": true,
+          "speed": -0.04148
+        },
+        "neptune": {
+          "longitude": 1.636,
+          "sign": "Aries",
+          "degree": 1.636,
+          "retrograde": true,
+          "speed": -0.00518
+        },
+        "pluto": {
+          "longitude": 303.6208,
+          "sign": "Aquarius",
+          "degree": 3.6208,
+          "retrograde": false,
+          "speed": 0.02169
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.28
+        },
+        {
+          "planet_a": "mars",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.33
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.49
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.7
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.98
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "moon",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.66
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "jupiter",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.87
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.25
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 3.81
+        },
+        {
+          "planet_a": "venus",
+          "planet_b": "pluto",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 3.86
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.36
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.64
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.24
+        }
+      ]
+    }
+  ]
+}
