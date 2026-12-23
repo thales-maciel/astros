@@ -1,0 +1,4827 @@
+{
+  "date": "2026-12-24",
+  "timezone": "UTC",
+  "generated_at": "2026-12-23T13:53:43Z",
+  "daily": {
+    "headline": "Full Moon in Cancer",
+    "summary": "Full Moon conditions are active around 00:00 UTC with the Moon in Cancer. The Moon spends 24 hours in Cancer, setting the day's dominant emotional tone. The tightest major aspect is Moon square Saturn near 11:00 UTC with a 0.22 degree orb.",
+    "highlights": [
+      "Full Moon conditions are active around 00:00 UTC with the Moon in Cancer.",
+      "The Moon spends 24 hours in Cancer, setting the day's dominant emotional tone.",
+      "The tightest major aspect is Moon square Saturn near 11:00 UTC with a 0.22 degree orb."
+    ]
+  },
+  "hours": [
+    {
+      "hour": 0,
+      "datetime": "2026-12-24T00:00:00Z",
+      "headline": "Full Moon in Cancer",
+      "summary": "The Full Moon brings culmination, emotional visibility, and a sense that something is reaching its peak. The Moon in Cancer emphasizes care, memory, privacy, home, and emotional protection. Jupiter is retrograde, making growth, belief, opportunity, and meaning more reflective. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Moon squares Neptune, adding friction that asks for action, adjustment, or honesty. Mercury trines Jupiter, creating ease, flow, and natural support between their themes.",
+      "moon_phase": "Full Moon",
+      "moon_sign": "Cancer",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": true,
+        "saturn_retrograde": false,
+        "uranus_retrograde": true,
+        "neptune_retrograde": false,
+        "pluto_retrograde": false,
+        "full_moon": true,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 272.1704,
+          "sign": "Capricorn",
+          "degree": 2.1704,
+          "retrograde": false,
+          "speed": 1.01825
+        },
+        "moon": {
+          "longitude": 91.2936,
+          "sign": "Cancer",
+          "degree": 1.2936,
+          "retrograde": false,
+          "speed": 15.32032
+        },
+        "mercury": {
+          "longitude": 267.2257,
+          "sign": "Sagittarius",
+          "degree": 27.2257,
+          "retrograde": false,
+          "speed": 1.56816
+        },
+        "venus": {
+          "longitude": 225.7567,
+          "sign": "Scorpio",
+          "degree": 15.7567,
+          "retrograde": false,
+          "speed": 0.92991
+        },
+        "mars": {
+          "longitude": 158.6182,
+          "sign": "Virgo",
+          "degree": 8.6182,
+          "retrograde": false,
+          "speed": 0.19661
+        },
+        "jupiter": {
+          "longitude": 146.8284,
+          "sign": "Leo",
+          "degree": 26.8284,
+          "retrograde": true,
+          "speed": -0.03559
+        },
+        "saturn": {
+          "longitude": 8.0859,
+          "sign": "Aries",
+          "degree": 8.0859,
+          "retrograde": false,
+          "speed": 0.02374
+        },
+        "uranus": {
+          "longitude": 62.564,
+          "sign": "Gemini",
+          "degree": 2.564,
+          "retrograde": true,
+          "speed": -0.0348
+        },
+        "neptune": {
+          "longitude": 1.6484,
+          "sign": "Aries",
+          "degree": 1.6484,
+          "retrograde": false,
+          "speed": 0.00647
+        },
+        "pluto": {
+          "longitude": 304.1217,
+          "sign": "Aquarius",
+          "degree": 4.1217,
+          "retrograde": false,
+          "speed": 0.02788
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "moon",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.35
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.4
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.52
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "moon",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 0.88
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 0.92
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.56
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.47
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.96
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "mercury",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 4.07
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 4.42
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "jupiter",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.47
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "mercury",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 4.94
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.34
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 5.52
+        },
+        {
+          "planet_a": "jupiter",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.74
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.92
+        }
+      ]
+    },
+    {
+      "hour": 1,
+      "datetime": "2026-12-24T01:00:00Z",
+      "headline": "Full Moon in Cancer",
+      "summary": "The Full Moon brings culmination, emotional visibility, and a sense that something is reaching its peak. The Moon in Cancer emphasizes care, memory, privacy, home, and emotional protection. Jupiter is retrograde, making growth, belief, opportunity, and meaning more reflective. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Moon squares Neptune, adding friction that asks for action, adjustment, or honesty. Sun opposes Moon, highlighting polarity, projection, and the need for balance.",
+      "moon_phase": "Full Moon",
+      "moon_sign": "Cancer",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": true,
+        "saturn_retrograde": false,
+        "uranus_retrograde": true,
+        "neptune_retrograde": false,
+        "pluto_retrograde": false,
+        "full_moon": true,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 272.2128,
+          "sign": "Capricorn",
+          "degree": 2.2128,
+          "retrograde": false,
+          "speed": 1.01825
+        },
+        "moon": {
+          "longitude": 91.932,
+          "sign": "Cancer",
+          "degree": 1.932,
+          "retrograde": false,
+          "speed": 15.32144
+        },
+        "mercury": {
+          "longitude": 267.291,
+          "sign": "Sagittarius",
+          "degree": 27.291,
+          "retrograde": false,
+          "speed": 1.5683
+        },
+        "venus": {
+          "longitude": 225.7954,
+          "sign": "Scorpio",
+          "degree": 15.7954,
+          "retrograde": false,
+          "speed": 0.93033
+        },
+        "mars": {
+          "longitude": 158.6264,
+          "sign": "Virgo",
+          "degree": 8.6264,
+          "retrograde": false,
+          "speed": 0.19622
+        },
+        "jupiter": {
+          "longitude": 146.8269,
+          "sign": "Leo",
+          "degree": 26.8269,
+          "retrograde": true,
+          "speed": -0.03572
+        },
+        "saturn": {
+          "longitude": 8.0869,
+          "sign": "Aries",
+          "degree": 8.0869,
+          "retrograde": false,
+          "speed": 0.02382
+        },
+        "uranus": {
+          "longitude": 62.5626,
+          "sign": "Gemini",
+          "degree": 2.5626,
+          "retrograde": true,
+          "speed": -0.03478
+        },
+        "neptune": {
+          "longitude": 1.6486,
+          "sign": "Aries",
+          "degree": 1.6486,
+          "retrograde": false,
+          "speed": 0.0065
+        },
+        "pluto": {
+          "longitude": 304.1229,
+          "sign": "Aquarius",
+          "degree": 4.1229,
+          "retrograde": false,
+          "speed": 0.02789
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "moon",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.28
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "moon",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 0.28
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.46
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.56
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 0.91
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.56
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.47
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.96
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 4.36
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "mercury",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 4.64
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "mercury",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 4.92
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "jupiter",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 5.11
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.39
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 5.52
+        },
+        {
+          "planet_a": "jupiter",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.74
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.87
+        }
+      ]
+    },
+    {
+      "hour": 2,
+      "datetime": "2026-12-24T02:00:00Z",
+      "headline": "Full Moon in Cancer",
+      "summary": "The Full Moon brings culmination, emotional visibility, and a sense that something is reaching its peak. The Moon in Cancer emphasizes care, memory, privacy, home, and emotional protection. Jupiter is retrograde, making growth, belief, opportunity, and meaning more reflective. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Sun opposes Moon, highlighting polarity, projection, and the need for balance. Mercury trines Jupiter, creating ease, flow, and natural support between their themes.",
+      "moon_phase": "Full Moon",
+      "moon_sign": "Cancer",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": true,
+        "saturn_retrograde": false,
+        "uranus_retrograde": true,
+        "neptune_retrograde": false,
+        "pluto_retrograde": false,
+        "full_moon": true,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 272.2553,
+          "sign": "Capricorn",
+          "degree": 2.2553,
+          "retrograde": false,
+          "speed": 1.01825
+        },
+        "moon": {
+          "longitude": 92.5704,
+          "sign": "Cancer",
+          "degree": 2.5704,
+          "retrograde": false,
+          "speed": 15.32223
+        },
+        "mercury": {
+          "longitude": 267.3564,
+          "sign": "Sagittarius",
+          "degree": 27.3564,
+          "retrograde": false,
+          "speed": 1.56845
+        },
+        "venus": {
+          "longitude": 225.8342,
+          "sign": "Scorpio",
+          "degree": 15.8342,
+          "retrograde": false,
+          "speed": 0.93075
+        },
+        "mars": {
+          "longitude": 158.6345,
+          "sign": "Virgo",
+          "degree": 8.6345,
+          "retrograde": false,
+          "speed": 0.19582
+        },
+        "jupiter": {
+          "longitude": 146.8254,
+          "sign": "Leo",
+          "degree": 26.8254,
+          "retrograde": true,
+          "speed": -0.03585
+        },
+        "saturn": {
+          "longitude": 8.0879,
+          "sign": "Aries",
+          "degree": 8.0879,
+          "retrograde": false,
+          "speed": 0.02389
+        },
+        "uranus": {
+          "longitude": 62.5611,
+          "sign": "Gemini",
+          "degree": 2.5611,
+          "retrograde": true,
+          "speed": -0.03475
+        },
+        "neptune": {
+          "longitude": 1.6489,
+          "sign": "Aries",
+          "degree": 1.6489,
+          "retrograde": false,
+          "speed": 0.00652
+        },
+        "pluto": {
+          "longitude": 304.1241,
+          "sign": "Aquarius",
+          "degree": 4.1241,
+          "retrograde": false,
+          "speed": 0.0279
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "sun",
+          "planet_b": "moon",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 0.32
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.53
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.61
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 0.91
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.92
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.56
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.48
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.96
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 4.29
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "mercury",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 4.9
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "mercury",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 5.21
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.43
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.52
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 5.53
+        },
+        {
+          "planet_a": "jupiter",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.74
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "jupiter",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 5.75
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.83
+        }
+      ]
+    },
+    {
+      "hour": 3,
+      "datetime": "2026-12-24T03:00:00Z",
+      "headline": "Full Moon in Cancer",
+      "summary": "The Full Moon brings culmination, emotional visibility, and a sense that something is reaching its peak. The Moon in Cancer emphasizes care, memory, privacy, home, and emotional protection. Jupiter is retrograde, making growth, belief, opportunity, and meaning more reflective. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Mercury trines Jupiter, creating ease, flow, and natural support between their themes. Sun squares Neptune, adding friction that asks for action, adjustment, or honesty.",
+      "moon_phase": "Full Moon",
+      "moon_sign": "Cancer",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": true,
+        "saturn_retrograde": false,
+        "uranus_retrograde": true,
+        "neptune_retrograde": false,
+        "pluto_retrograde": false,
+        "full_moon": true,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 272.2977,
+          "sign": "Capricorn",
+          "degree": 2.2977,
+          "retrograde": false,
+          "speed": 1.01826
+        },
+        "moon": {
+          "longitude": 93.2089,
+          "sign": "Cancer",
+          "degree": 3.2089,
+          "retrograde": false,
+          "speed": 15.32269
+        },
+        "mercury": {
+          "longitude": 267.4217,
+          "sign": "Sagittarius",
+          "degree": 27.4217,
+          "retrograde": false,
+          "speed": 1.56859
+        },
+        "venus": {
+          "longitude": 225.873,
+          "sign": "Scorpio",
+          "degree": 15.873,
+          "retrograde": false,
+          "speed": 0.93117
+        },
+        "mars": {
+          "longitude": 158.6427,
+          "sign": "Virgo",
+          "degree": 8.6427,
+          "retrograde": false,
+          "speed": 0.19543
+        },
+        "jupiter": {
+          "longitude": 146.8239,
+          "sign": "Leo",
+          "degree": 26.8239,
+          "retrograde": true,
+          "speed": -0.03599
+        },
+        "saturn": {
+          "longitude": 8.0889,
+          "sign": "Aries",
+          "degree": 8.0889,
+          "retrograde": false,
+          "speed": 0.02397
+        },
+        "uranus": {
+          "longitude": 62.5597,
+          "sign": "Gemini",
+          "degree": 2.5597,
+          "retrograde": true,
+          "speed": -0.03473
+        },
+        "neptune": {
+          "longitude": 1.6492,
+          "sign": "Aries",
+          "degree": 1.6492,
+          "retrograde": false,
+          "speed": 0.00654
+        },
+        "pluto": {
+          "longitude": 304.1252,
+          "sign": "Aquarius",
+          "degree": 4.1252,
+          "retrograde": false,
+          "speed": 0.02791
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.6
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.65
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "moon",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 0.91
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 0.91
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 1.56
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.57
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.48
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.96
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 4.23
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 4.88
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "mercury",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 4.88
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 5.43
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.47
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 5.53
+        },
+        {
+          "planet_a": "jupiter",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.74
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "mercury",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 5.79
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.79
+        }
+      ]
+    },
+    {
+      "hour": 4,
+      "datetime": "2026-12-24T04:00:00Z",
+      "headline": "Full Moon in Cancer",
+      "summary": "The Full Moon brings culmination, emotional visibility, and a sense that something is reaching its peak. The Moon in Cancer emphasizes care, memory, privacy, home, and emotional protection. Jupiter is retrograde, making growth, belief, opportunity, and meaning more reflective. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Mercury trines Jupiter, creating ease, flow, and natural support between their themes. Sun squares Neptune, adding friction that asks for action, adjustment, or honesty.",
+      "moon_phase": "Full Moon",
+      "moon_sign": "Cancer",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": true,
+        "saturn_retrograde": false,
+        "uranus_retrograde": true,
+        "neptune_retrograde": false,
+        "pluto_retrograde": false,
+        "full_moon": true,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 272.3401,
+          "sign": "Capricorn",
+          "degree": 2.3401,
+          "retrograde": false,
+          "speed": 1.01826
+        },
+        "moon": {
+          "longitude": 93.8473,
+          "sign": "Cancer",
+          "degree": 3.8473,
+          "retrograde": false,
+          "speed": 15.32282
+        },
+        "mercury": {
+          "longitude": 267.4871,
+          "sign": "Sagittarius",
+          "degree": 27.4871,
+          "retrograde": false,
+          "speed": 1.56874
+        },
+        "venus": {
+          "longitude": 225.9118,
+          "sign": "Scorpio",
+          "degree": 15.9118,
+          "retrograde": false,
+          "speed": 0.93159
+        },
+        "mars": {
+          "longitude": 158.6508,
+          "sign": "Virgo",
+          "degree": 8.6508,
+          "retrograde": false,
+          "speed": 0.19504
+        },
+        "jupiter": {
+          "longitude": 146.8224,
+          "sign": "Leo",
+          "degree": 26.8224,
+          "retrograde": true,
+          "speed": -0.03612
+        },
+        "saturn": {
+          "longitude": 8.0899,
+          "sign": "Aries",
+          "degree": 8.0899,
+          "retrograde": false,
+          "speed": 0.02404
+        },
+        "uranus": {
+          "longitude": 62.5582,
+          "sign": "Gemini",
+          "degree": 2.5582,
+          "retrograde": true,
+          "speed": -0.03471
+        },
+        "neptune": {
+          "longitude": 1.6495,
+          "sign": "Aries",
+          "degree": 1.6495,
+          "retrograde": false,
+          "speed": 0.00657
+        },
+        "pluto": {
+          "longitude": 304.1264,
+          "sign": "Aquarius",
+          "degree": 4.1264,
+          "retrograde": false,
+          "speed": 0.02792
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.66
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.69
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 0.91
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "moon",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 1.51
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.57
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 2.2
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.48
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.96
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 4.16
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 4.24
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.8
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "mercury",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 4.85
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.52
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 5.53
+        },
+        {
+          "planet_a": "jupiter",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.74
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.75
+        }
+      ]
+    },
+    {
+      "hour": 5,
+      "datetime": "2026-12-24T05:00:00Z",
+      "headline": "Full Moon in Cancer",
+      "summary": "The Full Moon brings culmination, emotional visibility, and a sense that something is reaching its peak. The Moon in Cancer emphasizes care, memory, privacy, home, and emotional protection. Jupiter is retrograde, making growth, belief, opportunity, and meaning more reflective. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Mercury trines Jupiter, creating ease, flow, and natural support between their themes. Sun squares Neptune, adding friction that asks for action, adjustment, or honesty.",
+      "moon_phase": "Full Moon",
+      "moon_sign": "Cancer",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": true,
+        "saturn_retrograde": false,
+        "uranus_retrograde": true,
+        "neptune_retrograde": false,
+        "pluto_retrograde": false,
+        "full_moon": true,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 272.3826,
+          "sign": "Capricorn",
+          "degree": 2.3826,
+          "retrograde": false,
+          "speed": 1.01827
+        },
+        "moon": {
+          "longitude": 94.4858,
+          "sign": "Cancer",
+          "degree": 4.4858,
+          "retrograde": false,
+          "speed": 15.32262
+        },
+        "mercury": {
+          "longitude": 267.5524,
+          "sign": "Sagittarius",
+          "degree": 27.5524,
+          "retrograde": false,
+          "speed": 1.56888
+        },
+        "venus": {
+          "longitude": 225.9506,
+          "sign": "Scorpio",
+          "degree": 15.9506,
+          "retrograde": false,
+          "speed": 0.93201
+        },
+        "mars": {
+          "longitude": 158.6589,
+          "sign": "Virgo",
+          "degree": 8.6589,
+          "retrograde": false,
+          "speed": 0.19464
+        },
+        "jupiter": {
+          "longitude": 146.8209,
+          "sign": "Leo",
+          "degree": 26.8209,
+          "retrograde": true,
+          "speed": -0.03625
+        },
+        "saturn": {
+          "longitude": 8.0909,
+          "sign": "Aries",
+          "degree": 8.0909,
+          "retrograde": false,
+          "speed": 0.02412
+        },
+        "uranus": {
+          "longitude": 62.5568,
+          "sign": "Gemini",
+          "degree": 2.5568,
+          "retrograde": true,
+          "speed": -0.03469
+        },
+        "neptune": {
+          "longitude": 1.6497,
+          "sign": "Aries",
+          "degree": 1.6497,
+          "retrograde": false,
+          "speed": 0.00659
+        },
+        "pluto": {
+          "longitude": 304.1276,
+          "sign": "Aquarius",
+          "degree": 4.1276,
+          "retrograde": false,
+          "speed": 0.02793
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.73
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.73
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 0.91
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.57
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "moon",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 2.1
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.48
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 2.84
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 3.61
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.96
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 4.1
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.17
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "mercury",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 4.83
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 5.53
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.56
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.71
+        },
+        {
+          "planet_a": "jupiter",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.74
+        }
+      ]
+    },
+    {
+      "hour": 6,
+      "datetime": "2026-12-24T06:00:00Z",
+      "headline": "Full Moon in Cancer",
+      "summary": "The Full Moon brings culmination, emotional visibility, and a sense that something is reaching its peak. The Moon in Cancer emphasizes care, memory, privacy, home, and emotional protection. Jupiter is retrograde, making growth, belief, opportunity, and meaning more reflective. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Sun squares Neptune, adding friction that asks for action, adjustment, or honesty. Mercury trines Jupiter, creating ease, flow, and natural support between their themes.",
+      "moon_phase": "Full Moon",
+      "moon_sign": "Cancer",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": true,
+        "saturn_retrograde": false,
+        "uranus_retrograde": true,
+        "neptune_retrograde": false,
+        "pluto_retrograde": false,
+        "full_moon": true,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 272.425,
+          "sign": "Capricorn",
+          "degree": 2.425,
+          "retrograde": false,
+          "speed": 1.01827
+        },
+        "moon": {
+          "longitude": 95.1242,
+          "sign": "Cancer",
+          "degree": 5.1242,
+          "retrograde": false,
+          "speed": 15.32209
+        },
+        "mercury": {
+          "longitude": 267.6178,
+          "sign": "Sagittarius",
+          "degree": 27.6178,
+          "retrograde": false,
+          "speed": 1.56903
+        },
+        "venus": {
+          "longitude": 225.9895,
+          "sign": "Scorpio",
+          "degree": 15.9895,
+          "retrograde": false,
+          "speed": 0.93243
+        },
+        "mars": {
+          "longitude": 158.667,
+          "sign": "Virgo",
+          "degree": 8.667,
+          "retrograde": false,
+          "speed": 0.19425
+        },
+        "jupiter": {
+          "longitude": 146.8194,
+          "sign": "Leo",
+          "degree": 26.8194,
+          "retrograde": true,
+          "speed": -0.03639
+        },
+        "saturn": {
+          "longitude": 8.0919,
+          "sign": "Aries",
+          "degree": 8.0919,
+          "retrograde": false,
+          "speed": 0.02419
+        },
+        "uranus": {
+          "longitude": 62.5553,
+          "sign": "Gemini",
+          "degree": 2.5553,
+          "retrograde": true,
+          "speed": -0.03467
+        },
+        "neptune": {
+          "longitude": 1.65,
+          "sign": "Aries",
+          "degree": 1.65,
+          "retrograde": false,
+          "speed": 0.00662
+        },
+        "pluto": {
+          "longitude": 304.1287,
+          "sign": "Aquarius",
+          "degree": 4.1287,
+          "retrograde": false,
+          "speed": 0.02794
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "sun",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.78
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.8
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 0.91
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.57
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.48
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "moon",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 2.7
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 2.97
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 3.47
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.54
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.96
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 4.03
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "mercury",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 4.81
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 5.54
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.61
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.67
+        },
+        {
+          "planet_a": "jupiter",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.74
+        }
+      ]
+    },
+    {
+      "hour": 7,
+      "datetime": "2026-12-24T07:00:00Z",
+      "headline": "Full Moon in Cancer",
+      "summary": "The Full Moon brings culmination, emotional visibility, and a sense that something is reaching its peak. The Moon in Cancer emphasizes care, memory, privacy, home, and emotional protection. Jupiter is retrograde, making growth, belief, opportunity, and meaning more reflective. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Sun squares Neptune, adding friction that asks for action, adjustment, or honesty. Mercury trines Jupiter, creating ease, flow, and natural support between their themes.",
+      "moon_phase": "Full Moon",
+      "moon_sign": "Cancer",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": true,
+        "saturn_retrograde": false,
+        "uranus_retrograde": true,
+        "neptune_retrograde": false,
+        "pluto_retrograde": false,
+        "full_moon": true,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 272.4674,
+          "sign": "Capricorn",
+          "degree": 2.4674,
+          "retrograde": false,
+          "speed": 1.01828
+        },
+        "moon": {
+          "longitude": 95.7626,
+          "sign": "Cancer",
+          "degree": 5.7626,
+          "retrograde": false,
+          "speed": 15.32124
+        },
+        "mercury": {
+          "longitude": 267.6832,
+          "sign": "Sagittarius",
+          "degree": 27.6832,
+          "retrograde": false,
+          "speed": 1.56917
+        },
+        "venus": {
+          "longitude": 226.0283,
+          "sign": "Scorpio",
+          "degree": 16.0283,
+          "retrograde": false,
+          "speed": 0.93285
+        },
+        "mars": {
+          "longitude": 158.6751,
+          "sign": "Virgo",
+          "degree": 8.6751,
+          "retrograde": false,
+          "speed": 0.19385
+        },
+        "jupiter": {
+          "longitude": 146.8179,
+          "sign": "Leo",
+          "degree": 26.8179,
+          "retrograde": true,
+          "speed": -0.03652
+        },
+        "saturn": {
+          "longitude": 8.0929,
+          "sign": "Aries",
+          "degree": 8.0929,
+          "retrograde": false,
+          "speed": 0.02426
+        },
+        "uranus": {
+          "longitude": 62.5539,
+          "sign": "Gemini",
+          "degree": 2.5539,
+          "retrograde": true,
+          "speed": -0.03465
+        },
+        "neptune": {
+          "longitude": 1.6503,
+          "sign": "Aries",
+          "degree": 1.6503,
+          "retrograde": false,
+          "speed": 0.00664
+        },
+        "pluto": {
+          "longitude": 304.1299,
+          "sign": "Aquarius",
+          "degree": 4.1299,
+          "retrograde": false,
+          "speed": 0.02795
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "sun",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.82
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.87
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 0.9
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.58
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 2.33
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.48
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.91
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "moon",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 3.3
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.96
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 3.97
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 4.11
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "mercury",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 4.78
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 5.54
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.63
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.65
+        },
+        {
+          "planet_a": "jupiter",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.74
+        }
+      ]
+    },
+    {
+      "hour": 8,
+      "datetime": "2026-12-24T08:00:00Z",
+      "headline": "Full Moon in Cancer",
+      "summary": "The Full Moon brings culmination, emotional visibility, and a sense that something is reaching its peak. The Moon in Cancer emphasizes care, memory, privacy, home, and emotional protection. Jupiter is retrograde, making growth, belief, opportunity, and meaning more reflective. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Sun squares Neptune, adding friction that asks for action, adjustment, or honesty. Uranus forms a sextile with Neptune, opening cooperative opportunities with light effort.",
+      "moon_phase": "Full Moon",
+      "moon_sign": "Cancer",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": true,
+        "saturn_retrograde": false,
+        "uranus_retrograde": true,
+        "neptune_retrograde": false,
+        "pluto_retrograde": false,
+        "full_moon": true,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 272.5098,
+          "sign": "Capricorn",
+          "degree": 2.5098,
+          "retrograde": false,
+          "speed": 1.01828
+        },
+        "moon": {
+          "longitude": 96.401,
+          "sign": "Cancer",
+          "degree": 6.401,
+          "retrograde": false,
+          "speed": 15.32005
+        },
+        "mercury": {
+          "longitude": 267.7486,
+          "sign": "Sagittarius",
+          "degree": 27.7486,
+          "retrograde": false,
+          "speed": 1.56932
+        },
+        "venus": {
+          "longitude": 226.0672,
+          "sign": "Scorpio",
+          "degree": 16.0672,
+          "retrograde": false,
+          "speed": 0.93326
+        },
+        "mars": {
+          "longitude": 158.6832,
+          "sign": "Virgo",
+          "degree": 8.6832,
+          "retrograde": false,
+          "speed": 0.19345
+        },
+        "jupiter": {
+          "longitude": 146.8164,
+          "sign": "Leo",
+          "degree": 26.8164,
+          "retrograde": true,
+          "speed": -0.03665
+        },
+        "saturn": {
+          "longitude": 8.0939,
+          "sign": "Aries",
+          "degree": 8.0939,
+          "retrograde": false,
+          "speed": 0.02434
+        },
+        "uranus": {
+          "longitude": 62.5524,
+          "sign": "Gemini",
+          "degree": 2.5524,
+          "retrograde": true,
+          "speed": -0.03463
+        },
+        "neptune": {
+          "longitude": 1.6506,
+          "sign": "Aries",
+          "degree": 1.6506,
+          "retrograde": false,
+          "speed": 0.00666
+        },
+        "pluto": {
+          "longitude": 304.131,
+          "sign": "Aquarius",
+          "degree": 4.131,
+          "retrograde": false,
+          "speed": 0.02796
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "sun",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.86
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 0.9
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.93
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.58
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 1.69
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.28
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.48
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "moon",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 3.89
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 3.9
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.96
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 4.75
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "mercury",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 4.76
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 5.54
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.58
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.69
+        },
+        {
+          "planet_a": "jupiter",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.74
+        }
+      ]
+    },
+    {
+      "hour": 9,
+      "datetime": "2026-12-24T09:00:00Z",
+      "headline": "Full Moon in Cancer",
+      "summary": "The Full Moon brings culmination, emotional visibility, and a sense that something is reaching its peak. The Moon in Cancer emphasizes care, memory, privacy, home, and emotional protection. Jupiter is retrograde, making growth, belief, opportunity, and meaning more reflective. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Sun squares Neptune, adding friction that asks for action, adjustment, or honesty. Uranus forms a sextile with Neptune, opening cooperative opportunities with light effort.",
+      "moon_phase": "Full Moon",
+      "moon_sign": "Cancer",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": true,
+        "saturn_retrograde": false,
+        "uranus_retrograde": true,
+        "neptune_retrograde": false,
+        "pluto_retrograde": false,
+        "full_moon": true,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 272.5523,
+          "sign": "Capricorn",
+          "degree": 2.5523,
+          "retrograde": false,
+          "speed": 1.01829
+        },
+        "moon": {
+          "longitude": 97.0393,
+          "sign": "Cancer",
+          "degree": 7.0393,
+          "retrograde": false,
+          "speed": 15.31854
+        },
+        "mercury": {
+          "longitude": 267.814,
+          "sign": "Sagittarius",
+          "degree": 27.814,
+          "retrograde": false,
+          "speed": 1.56947
+        },
+        "venus": {
+          "longitude": 226.1061,
+          "sign": "Scorpio",
+          "degree": 16.1061,
+          "retrograde": false,
+          "speed": 0.93368
+        },
+        "mars": {
+          "longitude": 158.6912,
+          "sign": "Virgo",
+          "degree": 8.6912,
+          "retrograde": false,
+          "speed": 0.19306
+        },
+        "jupiter": {
+          "longitude": 146.8148,
+          "sign": "Leo",
+          "degree": 26.8148,
+          "retrograde": true,
+          "speed": -0.03679
+        },
+        "saturn": {
+          "longitude": 8.0949,
+          "sign": "Aries",
+          "degree": 8.0949,
+          "retrograde": false,
+          "speed": 0.02441
+        },
+        "uranus": {
+          "longitude": 62.551,
+          "sign": "Gemini",
+          "degree": 2.551,
+          "retrograde": true,
+          "speed": -0.03461
+        },
+        "neptune": {
+          "longitude": 1.6508,
+          "sign": "Aries",
+          "degree": 1.6508,
+          "retrograde": false,
+          "speed": 0.00669
+        },
+        "pluto": {
+          "longitude": 304.1322,
+          "sign": "Aquarius",
+          "degree": 4.1322,
+          "retrograde": false,
+          "speed": 0.02797
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "sun",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.9
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 0.9
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.0
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 1.06
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.58
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.65
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.48
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 3.84
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.96
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "moon",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 4.49
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "mercury",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 4.74
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.39
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 5.54
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.54
+        },
+        {
+          "planet_a": "jupiter",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.74
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.74
+        }
+      ]
+    },
+    {
+      "hour": 10,
+      "datetime": "2026-12-24T10:00:00Z",
+      "headline": "Full Moon in Cancer",
+      "summary": "The Full Moon brings culmination, emotional visibility, and a sense that something is reaching its peak. The Moon in Cancer emphasizes care, memory, privacy, home, and emotional protection. Jupiter is retrograde, making growth, belief, opportunity, and meaning more reflective. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Moon squares Saturn, adding friction that asks for action, adjustment, or honesty. Uranus forms a sextile with Neptune, opening cooperative opportunities with light effort.",
+      "moon_phase": "Full Moon",
+      "moon_sign": "Cancer",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": true,
+        "saturn_retrograde": false,
+        "uranus_retrograde": true,
+        "neptune_retrograde": false,
+        "pluto_retrograde": false,
+        "full_moon": true,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 272.5947,
+          "sign": "Capricorn",
+          "degree": 2.5947,
+          "retrograde": false,
+          "speed": 1.01829
+        },
+        "moon": {
+          "longitude": 97.6775,
+          "sign": "Cancer",
+          "degree": 7.6775,
+          "retrograde": false,
+          "speed": 15.31671
+        },
+        "mercury": {
+          "longitude": 267.8794,
+          "sign": "Sagittarius",
+          "degree": 27.8794,
+          "retrograde": false,
+          "speed": 1.56961
+        },
+        "venus": {
+          "longitude": 226.145,
+          "sign": "Scorpio",
+          "degree": 16.145,
+          "retrograde": false,
+          "speed": 0.9341
+        },
+        "mars": {
+          "longitude": 158.6993,
+          "sign": "Virgo",
+          "degree": 8.6993,
+          "retrograde": false,
+          "speed": 0.19266
+        },
+        "jupiter": {
+          "longitude": 146.8133,
+          "sign": "Leo",
+          "degree": 26.8133,
+          "retrograde": true,
+          "speed": -0.03692
+        },
+        "saturn": {
+          "longitude": 8.0959,
+          "sign": "Aries",
+          "degree": 8.0959,
+          "retrograde": false,
+          "speed": 0.02449
+        },
+        "uranus": {
+          "longitude": 62.5495,
+          "sign": "Gemini",
+          "degree": 2.5495,
+          "retrograde": true,
+          "speed": -0.03459
+        },
+        "neptune": {
+          "longitude": 1.6511,
+          "sign": "Aries",
+          "degree": 1.6511,
+          "retrograde": false,
+          "speed": 0.00671
+        },
+        "pluto": {
+          "longitude": 304.1334,
+          "sign": "Aquarius",
+          "degree": 4.1334,
+          "retrograde": false,
+          "speed": 0.02798
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.42
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 0.9
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.94
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.02
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.07
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.58
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.48
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 3.77
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.96
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "mercury",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 4.72
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "moon",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 5.08
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.5
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 5.55
+        },
+        {
+          "planet_a": "jupiter",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.74
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.78
+        }
+      ]
+    },
+    {
+      "hour": 11,
+      "datetime": "2026-12-24T11:00:00Z",
+      "headline": "Full Moon in Cancer",
+      "summary": "The Full Moon brings culmination, emotional visibility, and a sense that something is reaching its peak. The Moon in Cancer emphasizes care, memory, privacy, home, and emotional protection. Jupiter is retrograde, making growth, belief, opportunity, and meaning more reflective. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Moon squares Saturn, adding friction that asks for action, adjustment, or honesty. Moon forms a sextile with Mars, opening cooperative opportunities with light effort.",
+      "moon_phase": "Full Moon",
+      "moon_sign": "Cancer",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": true,
+        "saturn_retrograde": false,
+        "uranus_retrograde": true,
+        "neptune_retrograde": false,
+        "pluto_retrograde": false,
+        "full_moon": true,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 272.6371,
+          "sign": "Capricorn",
+          "degree": 2.6371,
+          "retrograde": false,
+          "speed": 1.0183
+        },
+        "moon": {
+          "longitude": 98.3157,
+          "sign": "Cancer",
+          "degree": 8.3157,
+          "retrograde": false,
+          "speed": 15.31455
+        },
+        "mercury": {
+          "longitude": 267.9448,
+          "sign": "Sagittarius",
+          "degree": 27.9448,
+          "retrograde": false,
+          "speed": 1.56976
+        },
+        "venus": {
+          "longitude": 226.1839,
+          "sign": "Scorpio",
+          "degree": 16.1839,
+          "retrograde": false,
+          "speed": 0.93451
+        },
+        "mars": {
+          "longitude": 158.7073,
+          "sign": "Virgo",
+          "degree": 8.7073,
+          "retrograde": false,
+          "speed": 0.19226
+        },
+        "jupiter": {
+          "longitude": 146.8118,
+          "sign": "Leo",
+          "degree": 26.8118,
+          "retrograde": true,
+          "speed": -0.03705
+        },
+        "saturn": {
+          "longitude": 8.097,
+          "sign": "Aries",
+          "degree": 8.097,
+          "retrograde": false,
+          "speed": 0.02456
+        },
+        "uranus": {
+          "longitude": 62.5481,
+          "sign": "Gemini",
+          "degree": 2.5481,
+          "retrograde": true,
+          "speed": -0.03457
+        },
+        "neptune": {
+          "longitude": 1.6514,
+          "sign": "Aries",
+          "degree": 1.6514,
+          "retrograde": false,
+          "speed": 0.00673
+        },
+        "pluto": {
+          "longitude": 304.1345,
+          "sign": "Aquarius",
+          "degree": 4.1345,
+          "retrograde": false,
+          "speed": 0.02799
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.22
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 0.39
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 0.9
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.99
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.13
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.59
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.48
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 3.71
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.96
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "mercury",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 4.69
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.46
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 5.55
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "moon",
+          "aspect": "opposition",
+          "exact_angle": 180,
+          "orb": 5.68
+        },
+        {
+          "planet_a": "jupiter",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.74
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.83
+        }
+      ]
+    },
+    {
+      "hour": 12,
+      "datetime": "2026-12-24T12:00:00Z",
+      "headline": "Moon sextiles Mars",
+      "summary": "The Full Moon brings culmination, emotional visibility, and a sense that something is reaching its peak. The Moon in Cancer emphasizes care, memory, privacy, home, and emotional protection. Jupiter is retrograde, making growth, belief, opportunity, and meaning more reflective. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Moon forms a sextile with Mars, opening cooperative opportunities with light effort. Moon squares Saturn, adding friction that asks for action, adjustment, or honesty.",
+      "moon_phase": "Full Moon",
+      "moon_sign": "Cancer",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": true,
+        "saturn_retrograde": false,
+        "uranus_retrograde": true,
+        "neptune_retrograde": false,
+        "pluto_retrograde": false,
+        "full_moon": false,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 272.6796,
+          "sign": "Capricorn",
+          "degree": 2.6796,
+          "retrograde": false,
+          "speed": 1.0183
+        },
+        "moon": {
+          "longitude": 98.9537,
+          "sign": "Cancer",
+          "degree": 8.9537,
+          "retrograde": false,
+          "speed": 15.31206
+        },
+        "mercury": {
+          "longitude": 268.0102,
+          "sign": "Sagittarius",
+          "degree": 28.0102,
+          "retrograde": false,
+          "speed": 1.56991
+        },
+        "venus": {
+          "longitude": 226.2229,
+          "sign": "Scorpio",
+          "degree": 16.2229,
+          "retrograde": false,
+          "speed": 0.93493
+        },
+        "mars": {
+          "longitude": 158.7153,
+          "sign": "Virgo",
+          "degree": 8.7153,
+          "retrograde": false,
+          "speed": 0.19187
+        },
+        "jupiter": {
+          "longitude": 146.8102,
+          "sign": "Leo",
+          "degree": 26.8102,
+          "retrograde": true,
+          "speed": -0.03719
+        },
+        "saturn": {
+          "longitude": 8.098,
+          "sign": "Aries",
+          "degree": 8.098,
+          "retrograde": false,
+          "speed": 0.02463
+        },
+        "uranus": {
+          "longitude": 62.5467,
+          "sign": "Gemini",
+          "degree": 2.5467,
+          "retrograde": true,
+          "speed": -0.03455
+        },
+        "neptune": {
+          "longitude": 1.6517,
+          "sign": "Aries",
+          "degree": 1.6517,
+          "retrograde": false,
+          "speed": 0.00676
+        },
+        "pluto": {
+          "longitude": 304.1357,
+          "sign": "Aquarius",
+          "degree": 4.1357,
+          "retrograde": false,
+          "speed": 0.028
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "moon",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 0.24
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 0.86
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 0.9
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 1.03
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.2
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.59
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.48
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 3.64
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.96
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "mercury",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 4.67
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.42
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 5.55
+        },
+        {
+          "planet_a": "jupiter",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.74
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.87
+        }
+      ]
+    },
+    {
+      "hour": 13,
+      "datetime": "2026-12-24T13:00:00Z",
+      "headline": "Moon sextiles Mars",
+      "summary": "The Full Moon brings culmination, emotional visibility, and a sense that something is reaching its peak. The Moon in Cancer emphasizes care, memory, privacy, home, and emotional protection. Jupiter is retrograde, making growth, belief, opportunity, and meaning more reflective. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Moon forms a sextile with Mars, opening cooperative opportunities with light effort. Uranus forms a sextile with Neptune, opening cooperative opportunities with light effort.",
+      "moon_phase": "Full Moon",
+      "moon_sign": "Cancer",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": true,
+        "saturn_retrograde": false,
+        "uranus_retrograde": true,
+        "neptune_retrograde": false,
+        "pluto_retrograde": false,
+        "full_moon": false,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 272.722,
+          "sign": "Capricorn",
+          "degree": 2.722,
+          "retrograde": false,
+          "speed": 1.01831
+        },
+        "moon": {
+          "longitude": 99.5917,
+          "sign": "Cancer",
+          "degree": 9.5917,
+          "retrograde": false,
+          "speed": 15.30926
+        },
+        "mercury": {
+          "longitude": 268.0756,
+          "sign": "Sagittarius",
+          "degree": 28.0756,
+          "retrograde": false,
+          "speed": 1.57006
+        },
+        "venus": {
+          "longitude": 226.2619,
+          "sign": "Scorpio",
+          "degree": 16.2619,
+          "retrograde": false,
+          "speed": 0.93534
+        },
+        "mars": {
+          "longitude": 158.7233,
+          "sign": "Virgo",
+          "degree": 8.7233,
+          "retrograde": false,
+          "speed": 0.19147
+        },
+        "jupiter": {
+          "longitude": 146.8087,
+          "sign": "Leo",
+          "degree": 26.8087,
+          "retrograde": true,
+          "speed": -0.03732
+        },
+        "saturn": {
+          "longitude": 8.099,
+          "sign": "Aries",
+          "degree": 8.099,
+          "retrograde": false,
+          "speed": 0.02471
+        },
+        "uranus": {
+          "longitude": 62.5452,
+          "sign": "Gemini",
+          "degree": 2.5452,
+          "retrograde": true,
+          "speed": -0.03453
+        },
+        "neptune": {
+          "longitude": 1.652,
+          "sign": "Aries",
+          "degree": 1.652,
+          "retrograde": false,
+          "speed": 0.00678
+        },
+        "pluto": {
+          "longitude": 304.1369,
+          "sign": "Aquarius",
+          "degree": 4.1369,
+          "retrograde": false,
+          "speed": 0.02801
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "moon",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 0.87
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 0.89
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 1.07
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.27
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 1.49
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.59
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.48
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 3.58
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.96
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "mercury",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 4.65
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.38
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 5.55
+        },
+        {
+          "planet_a": "jupiter",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.74
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.91
+        }
+      ]
+    },
+    {
+      "hour": 14,
+      "datetime": "2026-12-24T14:00:00Z",
+      "headline": "Uranus sextiles Neptune",
+      "summary": "The Full Moon brings culmination, emotional visibility, and a sense that something is reaching its peak. The Moon in Cancer emphasizes care, memory, privacy, home, and emotional protection. Jupiter is retrograde, making growth, belief, opportunity, and meaning more reflective. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Uranus forms a sextile with Neptune, opening cooperative opportunities with light effort. Sun squares Neptune, adding friction that asks for action, adjustment, or honesty.",
+      "moon_phase": "Full Moon",
+      "moon_sign": "Cancer",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": true,
+        "saturn_retrograde": false,
+        "uranus_retrograde": true,
+        "neptune_retrograde": false,
+        "pluto_retrograde": false,
+        "full_moon": false,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 272.7644,
+          "sign": "Capricorn",
+          "degree": 2.7644,
+          "retrograde": false,
+          "speed": 1.01831
+        },
+        "moon": {
+          "longitude": 100.2295,
+          "sign": "Cancer",
+          "degree": 10.2295,
+          "retrograde": false,
+          "speed": 15.30613
+        },
+        "mercury": {
+          "longitude": 268.141,
+          "sign": "Sagittarius",
+          "degree": 28.141,
+          "retrograde": false,
+          "speed": 1.5702
+        },
+        "venus": {
+          "longitude": 226.3008,
+          "sign": "Scorpio",
+          "degree": 16.3008,
+          "retrograde": false,
+          "speed": 0.93575
+        },
+        "mars": {
+          "longitude": 158.7313,
+          "sign": "Virgo",
+          "degree": 8.7313,
+          "retrograde": false,
+          "speed": 0.19107
+        },
+        "jupiter": {
+          "longitude": 146.8071,
+          "sign": "Leo",
+          "degree": 26.8071,
+          "retrograde": true,
+          "speed": -0.03745
+        },
+        "saturn": {
+          "longitude": 8.1,
+          "sign": "Aries",
+          "degree": 8.1,
+          "retrograde": false,
+          "speed": 0.02478
+        },
+        "uranus": {
+          "longitude": 62.5438,
+          "sign": "Gemini",
+          "degree": 2.5438,
+          "retrograde": true,
+          "speed": -0.03451
+        },
+        "neptune": {
+          "longitude": 1.6522,
+          "sign": "Aries",
+          "degree": 1.6522,
+          "retrograde": false,
+          "speed": 0.0068
+        },
+        "pluto": {
+          "longitude": 304.138,
+          "sign": "Aquarius",
+          "degree": 4.138,
+          "retrograde": false,
+          "speed": 0.02802
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 0.89
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 1.11
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.33
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 1.5
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.59
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 2.13
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.49
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 3.51
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.96
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "mercury",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 4.62
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.34
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 5.56
+        },
+        {
+          "planet_a": "jupiter",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.74
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.96
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "mars",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.97
+        }
+      ]
+    },
+    {
+      "hour": 15,
+      "datetime": "2026-12-24T15:00:00Z",
+      "headline": "Uranus sextiles Neptune",
+      "summary": "The Full Moon brings culmination, emotional visibility, and a sense that something is reaching its peak. The Moon in Cancer emphasizes care, memory, privacy, home, and emotional protection. Jupiter is retrograde, making growth, belief, opportunity, and meaning more reflective. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Uranus forms a sextile with Neptune, opening cooperative opportunities with light effort. Sun squares Neptune, adding friction that asks for action, adjustment, or honesty.",
+      "moon_phase": "Full Moon",
+      "moon_sign": "Cancer",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": true,
+        "saturn_retrograde": false,
+        "uranus_retrograde": true,
+        "neptune_retrograde": false,
+        "pluto_retrograde": false,
+        "full_moon": false,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 272.8068,
+          "sign": "Capricorn",
+          "degree": 2.8068,
+          "retrograde": false,
+          "speed": 1.01832
+        },
+        "moon": {
+          "longitude": 100.8672,
+          "sign": "Cancer",
+          "degree": 10.8672,
+          "retrograde": false,
+          "speed": 15.30269
+        },
+        "mercury": {
+          "longitude": 268.2064,
+          "sign": "Sagittarius",
+          "degree": 28.2064,
+          "retrograde": false,
+          "speed": 1.57035
+        },
+        "venus": {
+          "longitude": 226.3398,
+          "sign": "Scorpio",
+          "degree": 16.3398,
+          "retrograde": false,
+          "speed": 0.93617
+        },
+        "mars": {
+          "longitude": 158.7392,
+          "sign": "Virgo",
+          "degree": 8.7392,
+          "retrograde": false,
+          "speed": 0.19067
+        },
+        "jupiter": {
+          "longitude": 146.8055,
+          "sign": "Leo",
+          "degree": 26.8055,
+          "retrograde": true,
+          "speed": -0.03759
+        },
+        "saturn": {
+          "longitude": 8.1011,
+          "sign": "Aries",
+          "degree": 8.1011,
+          "retrograde": false,
+          "speed": 0.02486
+        },
+        "uranus": {
+          "longitude": 62.5424,
+          "sign": "Gemini",
+          "degree": 2.5424,
+          "retrograde": true,
+          "speed": -0.03449
+        },
+        "neptune": {
+          "longitude": 1.6525,
+          "sign": "Aries",
+          "degree": 1.6525,
+          "retrograde": false,
+          "speed": 0.00683
+        },
+        "pluto": {
+          "longitude": 304.1392,
+          "sign": "Aquarius",
+          "degree": 4.1392,
+          "retrograde": false,
+          "speed": 0.02803
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 0.89
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 1.15
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.4
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.6
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.13
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.49
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 2.77
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 3.45
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.96
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "mercury",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 4.6
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.29
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "venus",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.47
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 5.56
+        },
+        {
+          "planet_a": "jupiter",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.74
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "mars",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.93
+        }
+      ]
+    },
+    {
+      "hour": 16,
+      "datetime": "2026-12-24T16:00:00Z",
+      "headline": "Uranus sextiles Neptune",
+      "summary": "The Full Moon brings culmination, emotional visibility, and a sense that something is reaching its peak. The Moon in Cancer emphasizes care, memory, privacy, home, and emotional protection. Jupiter is retrograde, making growth, belief, opportunity, and meaning more reflective. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Uranus forms a sextile with Neptune, opening cooperative opportunities with light effort. Sun squares Neptune, adding friction that asks for action, adjustment, or honesty.",
+      "moon_phase": "Full Moon",
+      "moon_sign": "Cancer",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": true,
+        "saturn_retrograde": false,
+        "uranus_retrograde": true,
+        "neptune_retrograde": false,
+        "pluto_retrograde": false,
+        "full_moon": false,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 272.8493,
+          "sign": "Capricorn",
+          "degree": 2.8493,
+          "retrograde": false,
+          "speed": 1.01832
+        },
+        "moon": {
+          "longitude": 101.5047,
+          "sign": "Cancer",
+          "degree": 11.5047,
+          "retrograde": false,
+          "speed": 15.29893
+        },
+        "mercury": {
+          "longitude": 268.2719,
+          "sign": "Sagittarius",
+          "degree": 28.2719,
+          "retrograde": false,
+          "speed": 1.5705
+        },
+        "venus": {
+          "longitude": 226.3788,
+          "sign": "Scorpio",
+          "degree": 16.3788,
+          "retrograde": false,
+          "speed": 0.93658
+        },
+        "mars": {
+          "longitude": 158.7471,
+          "sign": "Virgo",
+          "degree": 8.7471,
+          "retrograde": false,
+          "speed": 0.19027
+        },
+        "jupiter": {
+          "longitude": 146.804,
+          "sign": "Leo",
+          "degree": 26.804,
+          "retrograde": true,
+          "speed": -0.03772
+        },
+        "saturn": {
+          "longitude": 8.1021,
+          "sign": "Aries",
+          "degree": 8.1021,
+          "retrograde": false,
+          "speed": 0.02493
+        },
+        "uranus": {
+          "longitude": 62.5409,
+          "sign": "Gemini",
+          "degree": 2.5409,
+          "retrograde": true,
+          "speed": -0.03447
+        },
+        "neptune": {
+          "longitude": 1.6528,
+          "sign": "Aries",
+          "degree": 1.6528,
+          "retrograde": false,
+          "speed": 0.00685
+        },
+        "pluto": {
+          "longitude": 304.1404,
+          "sign": "Aquarius",
+          "degree": 4.1404,
+          "retrograde": false,
+          "speed": 0.02804
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 0.89
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 1.2
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.47
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.6
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.49
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.76
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 3.38
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 3.4
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.96
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "mercury",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 4.58
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "venus",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 4.87
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.25
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 5.56
+        },
+        {
+          "planet_a": "jupiter",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.74
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "mars",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.9
+        }
+      ]
+    },
+    {
+      "hour": 17,
+      "datetime": "2026-12-24T17:00:00Z",
+      "headline": "Uranus sextiles Neptune",
+      "summary": "The Full Moon brings culmination, emotional visibility, and a sense that something is reaching its peak. The Moon in Cancer emphasizes care, memory, privacy, home, and emotional protection. Jupiter is retrograde, making growth, belief, opportunity, and meaning more reflective. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Uranus forms a sextile with Neptune, opening cooperative opportunities with light effort. Sun squares Neptune, adding friction that asks for action, adjustment, or honesty.",
+      "moon_phase": "Full Moon",
+      "moon_sign": "Cancer",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": true,
+        "saturn_retrograde": false,
+        "uranus_retrograde": true,
+        "neptune_retrograde": false,
+        "pluto_retrograde": false,
+        "full_moon": false,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 272.8917,
+          "sign": "Capricorn",
+          "degree": 2.8917,
+          "retrograde": false,
+          "speed": 1.01833
+        },
+        "moon": {
+          "longitude": 102.1421,
+          "sign": "Cancer",
+          "degree": 12.1421,
+          "retrograde": false,
+          "speed": 15.29485
+        },
+        "mercury": {
+          "longitude": 268.3373,
+          "sign": "Sagittarius",
+          "degree": 28.3373,
+          "retrograde": false,
+          "speed": 1.57065
+        },
+        "venus": {
+          "longitude": 226.4179,
+          "sign": "Scorpio",
+          "degree": 16.4179,
+          "retrograde": false,
+          "speed": 0.93699
+        },
+        "mars": {
+          "longitude": 158.7551,
+          "sign": "Virgo",
+          "degree": 8.7551,
+          "retrograde": false,
+          "speed": 0.18988
+        },
+        "jupiter": {
+          "longitude": 146.8024,
+          "sign": "Leo",
+          "degree": 26.8024,
+          "retrograde": true,
+          "speed": -0.03785
+        },
+        "saturn": {
+          "longitude": 8.1032,
+          "sign": "Aries",
+          "degree": 8.1032,
+          "retrograde": false,
+          "speed": 0.025
+        },
+        "uranus": {
+          "longitude": 62.5395,
+          "sign": "Gemini",
+          "degree": 2.5395,
+          "retrograde": true,
+          "speed": -0.03445
+        },
+        "neptune": {
+          "longitude": 1.6531,
+          "sign": "Aries",
+          "degree": 1.6531,
+          "retrograde": false,
+          "speed": 0.00688
+        },
+        "pluto": {
+          "longitude": 304.1415,
+          "sign": "Aquarius",
+          "degree": 4.1415,
+          "retrograde": false,
+          "speed": 0.02804
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 0.89
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 1.24
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.53
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.6
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.49
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 3.32
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.39
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.96
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 4.04
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "venus",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 4.28
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "mercury",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 4.55
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.21
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 5.56
+        },
+        {
+          "planet_a": "jupiter",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.74
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "mars",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.86
+        }
+      ]
+    },
+    {
+      "hour": 18,
+      "datetime": "2026-12-24T18:00:00Z",
+      "headline": "Uranus sextiles Neptune",
+      "summary": "The Full Moon brings culmination, emotional visibility, and a sense that something is reaching its peak. The Moon in Cancer emphasizes care, memory, privacy, home, and emotional protection. Jupiter is retrograde, making growth, belief, opportunity, and meaning more reflective. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Uranus forms a sextile with Neptune, opening cooperative opportunities with light effort. Sun squares Neptune, adding friction that asks for action, adjustment, or honesty.",
+      "moon_phase": "Full Moon",
+      "moon_sign": "Cancer",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": true,
+        "saturn_retrograde": false,
+        "uranus_retrograde": true,
+        "neptune_retrograde": false,
+        "pluto_retrograde": false,
+        "full_moon": false,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 272.9341,
+          "sign": "Capricorn",
+          "degree": 2.9341,
+          "retrograde": false,
+          "speed": 1.01833
+        },
+        "moon": {
+          "longitude": 102.7793,
+          "sign": "Cancer",
+          "degree": 12.7793,
+          "retrograde": false,
+          "speed": 15.29046
+        },
+        "mercury": {
+          "longitude": 268.4028,
+          "sign": "Sagittarius",
+          "degree": 28.4028,
+          "retrograde": false,
+          "speed": 1.5708
+        },
+        "venus": {
+          "longitude": 226.4569,
+          "sign": "Scorpio",
+          "degree": 16.4569,
+          "retrograde": false,
+          "speed": 0.9374
+        },
+        "mars": {
+          "longitude": 158.763,
+          "sign": "Virgo",
+          "degree": 8.763,
+          "retrograde": false,
+          "speed": 0.18948
+        },
+        "jupiter": {
+          "longitude": 146.8008,
+          "sign": "Leo",
+          "degree": 26.8008,
+          "retrograde": true,
+          "speed": -0.03798
+        },
+        "saturn": {
+          "longitude": 8.1042,
+          "sign": "Aries",
+          "degree": 8.1042,
+          "retrograde": false,
+          "speed": 0.02508
+        },
+        "uranus": {
+          "longitude": 62.538,
+          "sign": "Gemini",
+          "degree": 2.538,
+          "retrograde": true,
+          "speed": -0.03443
+        },
+        "neptune": {
+          "longitude": 1.6534,
+          "sign": "Aries",
+          "degree": 1.6534,
+          "retrograde": false,
+          "speed": 0.0069
+        },
+        "pluto": {
+          "longitude": 304.1427,
+          "sign": "Aquarius",
+          "degree": 4.1427,
+          "retrograde": false,
+          "speed": 0.02805
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 0.88
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 1.28
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.6
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.6
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.49
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 3.25
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "venus",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 3.68
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.96
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.02
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "mercury",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 4.53
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 4.68
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.17
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 5.57
+        },
+        {
+          "planet_a": "jupiter",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.74
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "mars",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.83
+        }
+      ]
+    },
+    {
+      "hour": 19,
+      "datetime": "2026-12-24T19:00:00Z",
+      "headline": "Uranus sextiles Neptune",
+      "summary": "The Full Moon brings culmination, emotional visibility, and a sense that something is reaching its peak. The Moon in Cancer emphasizes care, memory, privacy, home, and emotional protection. Jupiter is retrograde, making growth, belief, opportunity, and meaning more reflective. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Uranus forms a sextile with Neptune, opening cooperative opportunities with light effort. Sun squares Neptune, adding friction that asks for action, adjustment, or honesty.",
+      "moon_phase": "Full Moon",
+      "moon_sign": "Cancer",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": true,
+        "saturn_retrograde": false,
+        "uranus_retrograde": true,
+        "neptune_retrograde": false,
+        "pluto_retrograde": false,
+        "full_moon": false,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 272.9766,
+          "sign": "Capricorn",
+          "degree": 2.9766,
+          "retrograde": false,
+          "speed": 1.01833
+        },
+        "moon": {
+          "longitude": 103.4163,
+          "sign": "Cancer",
+          "degree": 13.4163,
+          "retrograde": false,
+          "speed": 15.28575
+        },
+        "mercury": {
+          "longitude": 268.4682,
+          "sign": "Sagittarius",
+          "degree": 28.4682,
+          "retrograde": false,
+          "speed": 1.57095
+        },
+        "venus": {
+          "longitude": 226.496,
+          "sign": "Scorpio",
+          "degree": 16.496,
+          "retrograde": false,
+          "speed": 0.93781
+        },
+        "mars": {
+          "longitude": 158.7709,
+          "sign": "Virgo",
+          "degree": 8.7709,
+          "retrograde": false,
+          "speed": 0.18908
+        },
+        "jupiter": {
+          "longitude": 146.7992,
+          "sign": "Leo",
+          "degree": 26.7992,
+          "retrograde": true,
+          "speed": -0.03812
+        },
+        "saturn": {
+          "longitude": 8.1052,
+          "sign": "Aries",
+          "degree": 8.1052,
+          "retrograde": false,
+          "speed": 0.02515
+        },
+        "uranus": {
+          "longitude": 62.5366,
+          "sign": "Gemini",
+          "degree": 2.5366,
+          "retrograde": true,
+          "speed": -0.03441
+        },
+        "neptune": {
+          "longitude": 1.6537,
+          "sign": "Aries",
+          "degree": 1.6537,
+          "retrograde": false,
+          "speed": 0.00692
+        },
+        "pluto": {
+          "longitude": 304.1439,
+          "sign": "Aquarius",
+          "degree": 4.1439,
+          "retrograde": false,
+          "speed": 0.02806
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 0.88
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 1.32
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.61
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.67
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.49
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "venus",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 3.08
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 3.19
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.96
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "mercury",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 4.51
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 4.65
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.13
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.31
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 5.57
+        },
+        {
+          "planet_a": "jupiter",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.74
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "mars",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.79
+        }
+      ]
+    },
+    {
+      "hour": 20,
+      "datetime": "2026-12-24T20:00:00Z",
+      "headline": "Uranus sextiles Neptune",
+      "summary": "The Full Moon brings culmination, emotional visibility, and a sense that something is reaching its peak. The Moon in Cancer emphasizes care, memory, privacy, home, and emotional protection. Jupiter is retrograde, making growth, belief, opportunity, and meaning more reflective. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Uranus forms a sextile with Neptune, opening cooperative opportunities with light effort. Sun squares Neptune, adding friction that asks for action, adjustment, or honesty.",
+      "moon_phase": "Full Moon",
+      "moon_sign": "Cancer",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": true,
+        "saturn_retrograde": false,
+        "uranus_retrograde": true,
+        "neptune_retrograde": false,
+        "pluto_retrograde": false,
+        "full_moon": false,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 273.019,
+          "sign": "Capricorn",
+          "degree": 3.019,
+          "retrograde": false,
+          "speed": 1.01834
+        },
+        "moon": {
+          "longitude": 104.0531,
+          "sign": "Cancer",
+          "degree": 14.0531,
+          "retrograde": false,
+          "speed": 15.28074
+        },
+        "mercury": {
+          "longitude": 268.5337,
+          "sign": "Sagittarius",
+          "degree": 28.5337,
+          "retrograde": false,
+          "speed": 1.5711
+        },
+        "venus": {
+          "longitude": 226.5351,
+          "sign": "Scorpio",
+          "degree": 16.5351,
+          "retrograde": false,
+          "speed": 0.93822
+        },
+        "mars": {
+          "longitude": 158.7787,
+          "sign": "Virgo",
+          "degree": 8.7787,
+          "retrograde": false,
+          "speed": 0.18868
+        },
+        "jupiter": {
+          "longitude": 146.7976,
+          "sign": "Leo",
+          "degree": 26.7976,
+          "retrograde": true,
+          "speed": -0.03825
+        },
+        "saturn": {
+          "longitude": 8.1063,
+          "sign": "Aries",
+          "degree": 8.1063,
+          "retrograde": false,
+          "speed": 0.02523
+        },
+        "uranus": {
+          "longitude": 62.5352,
+          "sign": "Gemini",
+          "degree": 2.5352,
+          "retrograde": true,
+          "speed": -0.03439
+        },
+        "neptune": {
+          "longitude": 1.654,
+          "sign": "Aries",
+          "degree": 1.654,
+          "retrograde": false,
+          "speed": 0.00695
+        },
+        "pluto": {
+          "longitude": 304.1451,
+          "sign": "Aquarius",
+          "degree": 4.1451,
+          "retrograde": false,
+          "speed": 0.02807
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 0.88
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 1.37
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.61
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.74
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "venus",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 2.48
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.49
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 3.12
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.96
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "mercury",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 4.49
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.09
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 5.27
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 5.57
+        },
+        {
+          "planet_a": "jupiter",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.74
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "mars",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.76
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.95
+        }
+      ]
+    },
+    {
+      "hour": 21,
+      "datetime": "2026-12-24T21:00:00Z",
+      "headline": "Uranus sextiles Neptune",
+      "summary": "The Full Moon brings culmination, emotional visibility, and a sense that something is reaching its peak. The Moon in Cancer emphasizes care, memory, privacy, home, and emotional protection. Jupiter is retrograde, making growth, belief, opportunity, and meaning more reflective. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Uranus forms a sextile with Neptune, opening cooperative opportunities with light effort. Sun squares Neptune, adding friction that asks for action, adjustment, or honesty.",
+      "moon_phase": "Full Moon",
+      "moon_sign": "Cancer",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": true,
+        "saturn_retrograde": false,
+        "uranus_retrograde": true,
+        "neptune_retrograde": false,
+        "pluto_retrograde": false,
+        "full_moon": false,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 273.0614,
+          "sign": "Capricorn",
+          "degree": 3.0614,
+          "retrograde": false,
+          "speed": 1.01834
+        },
+        "moon": {
+          "longitude": 104.6897,
+          "sign": "Cancer",
+          "degree": 14.6897,
+          "retrograde": false,
+          "speed": 15.27542
+        },
+        "mercury": {
+          "longitude": 268.5991,
+          "sign": "Sagittarius",
+          "degree": 28.5991,
+          "retrograde": false,
+          "speed": 1.57126
+        },
+        "venus": {
+          "longitude": 226.5742,
+          "sign": "Scorpio",
+          "degree": 16.5742,
+          "retrograde": false,
+          "speed": 0.93863
+        },
+        "mars": {
+          "longitude": 158.7866,
+          "sign": "Virgo",
+          "degree": 8.7866,
+          "retrograde": false,
+          "speed": 0.18827
+        },
+        "jupiter": {
+          "longitude": 146.796,
+          "sign": "Leo",
+          "degree": 26.796,
+          "retrograde": true,
+          "speed": -0.03838
+        },
+        "saturn": {
+          "longitude": 8.1073,
+          "sign": "Aries",
+          "degree": 8.1073,
+          "retrograde": false,
+          "speed": 0.0253
+        },
+        "uranus": {
+          "longitude": 62.5337,
+          "sign": "Gemini",
+          "degree": 2.5337,
+          "retrograde": true,
+          "speed": -0.03437
+        },
+        "neptune": {
+          "longitude": 1.6542,
+          "sign": "Aries",
+          "degree": 1.6542,
+          "retrograde": false,
+          "speed": 0.00697
+        },
+        "pluto": {
+          "longitude": 304.1462,
+          "sign": "Aquarius",
+          "degree": 4.1462,
+          "retrograde": false,
+          "speed": 0.02808
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 0.88
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 1.41
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.61
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.8
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "venus",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.88
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.49
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 3.06
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.96
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "mercury",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 4.46
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.05
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 5.57
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "mars",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.73
+        },
+        {
+          "planet_a": "jupiter",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.74
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "mars",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 5.9
+        }
+      ]
+    },
+    {
+      "hour": 22,
+      "datetime": "2026-12-24T22:00:00Z",
+      "headline": "Uranus sextiles Neptune",
+      "summary": "The Full Moon brings culmination, emotional visibility, and a sense that something is reaching its peak. The Moon in Cancer emphasizes care, memory, privacy, home, and emotional protection. Jupiter is retrograde, making growth, belief, opportunity, and meaning more reflective. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Uranus forms a sextile with Neptune, opening cooperative opportunities with light effort. Moon trines Venus, creating ease, flow, and natural support between their themes.",
+      "moon_phase": "Full Moon",
+      "moon_sign": "Cancer",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": true,
+        "saturn_retrograde": false,
+        "uranus_retrograde": true,
+        "neptune_retrograde": false,
+        "pluto_retrograde": false,
+        "full_moon": false,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 273.1039,
+          "sign": "Capricorn",
+          "degree": 3.1039,
+          "retrograde": false,
+          "speed": 1.01835
+        },
+        "moon": {
+          "longitude": 105.326,
+          "sign": "Cancer",
+          "degree": 15.326,
+          "retrograde": false,
+          "speed": 15.26979
+        },
+        "mercury": {
+          "longitude": 268.6646,
+          "sign": "Sagittarius",
+          "degree": 28.6646,
+          "retrograde": false,
+          "speed": 1.57141
+        },
+        "venus": {
+          "longitude": 226.6133,
+          "sign": "Scorpio",
+          "degree": 16.6133,
+          "retrograde": false,
+          "speed": 0.93904
+        },
+        "mars": {
+          "longitude": 158.7944,
+          "sign": "Virgo",
+          "degree": 8.7944,
+          "retrograde": false,
+          "speed": 0.18787
+        },
+        "jupiter": {
+          "longitude": 146.7944,
+          "sign": "Leo",
+          "degree": 26.7944,
+          "retrograde": true,
+          "speed": -0.03852
+        },
+        "saturn": {
+          "longitude": 8.1084,
+          "sign": "Aries",
+          "degree": 8.1084,
+          "retrograde": false,
+          "speed": 0.02537
+        },
+        "uranus": {
+          "longitude": 62.5323,
+          "sign": "Gemini",
+          "degree": 2.5323,
+          "retrograde": true,
+          "speed": -0.03434
+        },
+        "neptune": {
+          "longitude": 1.6545,
+          "sign": "Aries",
+          "degree": 1.6545,
+          "retrograde": false,
+          "speed": 0.00699
+        },
+        "pluto": {
+          "longitude": 304.1474,
+          "sign": "Aquarius",
+          "degree": 4.1474,
+          "retrograde": false,
+          "speed": 0.02809
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 0.88
+        },
+        {
+          "planet_a": "moon",
+          "planet_b": "venus",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.29
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 1.45
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.62
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.87
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.49
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 2.99
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.96
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "mercury",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 4.44
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.0
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 5.58
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "mars",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.69
+        },
+        {
+          "planet_a": "jupiter",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.74
+        }
+      ]
+    },
+    {
+      "hour": 23,
+      "datetime": "2026-12-24T23:00:00Z",
+      "headline": "Moon trines Venus",
+      "summary": "The Full Moon brings culmination, emotional visibility, and a sense that something is reaching its peak. The Moon in Cancer emphasizes care, memory, privacy, home, and emotional protection. Jupiter is retrograde, making growth, belief, opportunity, and meaning more reflective. Uranus is retrograde, internalizing themes of disruption, liberation, and pattern-breaking. Moon trines Venus, creating ease, flow, and natural support between their themes. Uranus forms a sextile with Neptune, opening cooperative opportunities with light effort.",
+      "moon_phase": "Full Moon",
+      "moon_sign": "Cancer",
+      "flags": {
+        "mercury_retrograde": false,
+        "venus_retrograde": false,
+        "mars_retrograde": false,
+        "jupiter_retrograde": true,
+        "saturn_retrograde": false,
+        "uranus_retrograde": true,
+        "neptune_retrograde": false,
+        "pluto_retrograde": false,
+        "full_moon": false,
+        "new_moon": false
+      },
+      "planets": {
+        "sun": {
+          "longitude": 273.1463,
+          "sign": "Capricorn",
+          "degree": 3.1463,
+          "retrograde": false,
+          "speed": 1.01835
+        },
+        "moon": {
+          "longitude": 105.9621,
+          "sign": "Cancer",
+          "degree": 15.9621,
+          "retrograde": false,
+          "speed": 15.26386
+        },
+        "mercury": {
+          "longitude": 268.7301,
+          "sign": "Sagittarius",
+          "degree": 28.7301,
+          "retrograde": false,
+          "speed": 1.57156
+        },
+        "venus": {
+          "longitude": 226.6524,
+          "sign": "Scorpio",
+          "degree": 16.6524,
+          "retrograde": false,
+          "speed": 0.93944
+        },
+        "mars": {
+          "longitude": 158.8022,
+          "sign": "Virgo",
+          "degree": 8.8022,
+          "retrograde": false,
+          "speed": 0.18747
+        },
+        "jupiter": {
+          "longitude": 146.7928,
+          "sign": "Leo",
+          "degree": 26.7928,
+          "retrograde": true,
+          "speed": -0.03865
+        },
+        "saturn": {
+          "longitude": 8.1095,
+          "sign": "Aries",
+          "degree": 8.1095,
+          "retrograde": false,
+          "speed": 0.02545
+        },
+        "uranus": {
+          "longitude": 62.5309,
+          "sign": "Gemini",
+          "degree": 2.5309,
+          "retrograde": true,
+          "speed": -0.03432
+        },
+        "neptune": {
+          "longitude": 1.6548,
+          "sign": "Aries",
+          "degree": 1.6548,
+          "retrograde": false,
+          "speed": 0.00702
+        },
+        "pluto": {
+          "longitude": 304.1486,
+          "sign": "Aquarius",
+          "degree": 4.1486,
+          "retrograde": false,
+          "speed": 0.0281
+        }
+      },
+      "aspects": [
+        {
+          "planet_a": "moon",
+          "planet_b": "venus",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 0.69
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "neptune",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 0.88
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 1.49
+        },
+        {
+          "planet_a": "uranus",
+          "planet_b": "pluto",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.62
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "jupiter",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 1.94
+        },
+        {
+          "planet_a": "neptune",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 2.49
+        },
+        {
+          "planet_a": "mercury",
+          "planet_b": "neptune",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 2.92
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "pluto",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 3.96
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "mercury",
+          "aspect": "conjunction",
+          "exact_angle": 0,
+          "orb": 4.42
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "saturn",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 4.96
+        },
+        {
+          "planet_a": "saturn",
+          "planet_b": "uranus",
+          "aspect": "sextile",
+          "exact_angle": 60,
+          "orb": 5.58
+        },
+        {
+          "planet_a": "sun",
+          "planet_b": "mars",
+          "aspect": "trine",
+          "exact_angle": 120,
+          "orb": 5.66
+        },
+        {
+          "planet_a": "jupiter",
+          "planet_b": "uranus",
+          "aspect": "square",
+          "exact_angle": 90,
+          "orb": 5.74
+        }
+      ]
+    }
+  ]
+}
